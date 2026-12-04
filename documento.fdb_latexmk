@@ -1,20 +1,20 @@
 # Fdb version 4
-["bibtex documento"] 1795408822.38096 "documento.aux" "documento.bbl" "documento" 1795408965.82498 0
+["bibtex documento"] 1796420208.22261 "documento.aux" "documento.bbl" "documento" 1796420459.4813 0
   "./3-pos-textuais/referencias.bib" 1795392407 16567 4d99fa622b4e64f84b067f4b9e117eb8 ""
   "C:/Users/walis/AppData/Roaming/MiKTeX/bibtex/bib/abntex2/abntex2-options.bib" 1543103229 5396 4eb260dac60f150ae608d45252853090 ""
   "C:/Users/walis/AppData/Roaming/MiKTeX/bibtex/bst/abntex2/abntex2-alf.bst" 1543103230 60064 0819ac8568f9a482510a46e3a8a6f605 ""
-  "documento.aux" 1795408964 72246 35b146e8d46e740b7e10384779f66fd5 "pdflatex"
+  "documento.aux" 1796420458 72246 35b146e8d46e740b7e10384779f66fd5 "pdflatex"
   (generated)
   "documento.bbl"
   "documento.blg"
   (rewritten before read)
-["makeindex documento.idx"] 1795407507.59328 "documento.idx" "documento.ind" "documento" 1795408965.82461 0
-  "documento.idx" 1795408961 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+["makeindex documento.idx"] 1795407507.59328 "documento.idx" "documento.ind" "documento" 1796420459.48095 0
+  "documento.idx" 1796420455 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
   (generated)
   "documento.ilg"
   "documento.ind"
   (rewritten before read)
-["pdflatex"] 1795408960.71693 "c:/Users/walis/OneDrive/Documentos/TCC_Walisson/documento.tex" "documento.pdf" "documento" 1795408965.82556 0
+["pdflatex"] 1796420454.06782 "c:/Users/walis/OneDrive/Documentos/TCC_Walisson/documento.tex" "documento.pdf" "documento" 1796420459.48189 0
   "1-pre-textuais/abstract.tex" 1795383085 2467 fe7f1d2ba0c893fd67f91671528d0858 ""
   "1-pre-textuais/agradecimentos.tex" 1795403184 2426 8ca4c21dc6d4ebcbfced93b76e23d3e5 ""
   "1-pre-textuais/dedicatoria.tex" 1795399437 214 a785d9e518f843e2c73919d8eb5e7fa0 ""
@@ -24,7 +24,7 @@
   "2-textuais/1-introducao.tex" 1795146829 9673 68d25394b456f714660604c7b6fcc036 ""
   "2-textuais/2-fundamentacao-teorica.tex" 1795388684 32676 a34841b86f7cbb543753282fe148f4fa ""
   "2-textuais/3-metodologia.tex" 1795408960 74891 9563f151a2398089c95eeb48a502bc98 ""
-  "2-textuais/4-resultados.tex" 1795391532 30517 18a933751727e93b9e4603cdac0cb4d6 ""
+  "2-textuais/4-resultados.tex" 1796420453 30517 18a933751727e93b9e4603cdac0cb4d6 ""
   "2-textuais/5-conclusao.tex" 1795396557 5326 24f3cb3bfe41b511a84d932bea70decc ""
   "3-pos-textuais/apendices/apendice-a.tex" 1794799986 5938 3749865738b6417f74f5eb9695feb0e4 ""
   "3-pos-textuais/glossario.tex" 1775085270 1325 bece85bf2ed1bad79d64e9c045f5b991 ""
@@ -233,14 +233,14 @@
   "C:/Users/walis/AppData/Roaming/MiKTeX/tex/latex/xpatch/xpatch.sty" 1585221260 8510 7803f78066c4f9d008405191a4b43073 ""
   "c:/Users/walis/OneDrive/Documentos/TCC_Walisson/documento.tex" 1795408298 10730 dff902a9d03885eb6ef3725358a2ffac ""
   "documento.acr" 1795407721 5105 892e67ef97f7f234205111aed909c6cf ""
-  "documento.aux" 1795408964 72246 35b146e8d46e740b7e10384779f66fd5 "pdflatex"
-  "documento.bbl" 1795408822 11218 63c59a01ed8ca9eba8de64e257a60084 "bibtex documento"
+  "documento.aux" 1796420458 72246 35b146e8d46e740b7e10384779f66fd5 "pdflatex"
+  "documento.bbl" 1796420208 11218 63c59a01ed8ca9eba8de64e257a60084 "bibtex documento"
   "documento.glsdefs" 1786592293 398 74c743572a537185e509ee29475d98f7 ""
   "documento.ind" 1795407507 0 d41d8cd98f00b204e9800998ecf8427e "makeindex documento.idx"
-  "documento.lof" 1795408964 2261 6745e8a6efe7d638900eff3daa16a109 "pdflatex"
-  "documento.lot" 1795408964 1630 09b697a4ae715bfea97c79b05eb108f6 "pdflatex"
+  "documento.lof" 1796420458 2261 6745e8a6efe7d638900eff3daa16a109 "pdflatex"
+  "documento.lot" 1796420458 1630 09b697a4ae715bfea97c79b05eb108f6 "pdflatex"
   "documento.tex" 1795408298 10730 dff902a9d03885eb6ef3725358a2ffac ""
-  "documento.toc" 1795408964 9531 47c274f62fee9fc2be78a209a975c93b "pdflatex"
+  "documento.toc" 1796420458 9531 47c274f62fee9fc2be78a209a975c93b "pdflatex"
   "figuras/arquitetura-geral.pdf" 1794800116 1023909 ecd7fde0878983d47ef72cba75047da6 ""
   "figuras/avaliacao-conclusao-dificuldades.png" 1795377421 241047 af483e6db8c2df111fbb66ce3458d717 ""
   "figuras/cadastro-geojson.png" 1793980230 524598 a16962fa59a7af815da17661c165c0c2 ""
@@ -249,7 +249,7 @@
   "figuras/editor-geojson.png" 1793980542 836390 a81609af7f3201d5bfd93705ee307eaf ""
   "figuras/fluxo-comunicacao.pdf" 1793903580 214828 36ab1d572179de369c6f293d6996e4e8 ""
   "figuras/gerenciamento-camadas.png" 1793979968 164668 8581e21247c92aebe6c8fbf87b27d07d ""
-  "figuras/implantacao-docker.png" 1795374135 134547 acf06646c37202eacc9b64bd7e34407d ""
+  "figuras/implantacao-docker.png" 1796420443 148220 4a24f90aaa34c6a2a55b92e963e717ed ""
   "figuras/implantacao-railway.png" 1794786578 131971 8d4db1643689cf5d54c5fd53eed138d1 ""
   "figuras/implantacao-vercel.png" 1794786234 438658 acce907ebe59ac7a8d646ed8226de7c9 ""
   "figuras/interface-principal.png" 1794778290 1767753 125250cbaf48a94ce1b6dcf3cc7ab8b7 ""
