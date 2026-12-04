@@ -69,9 +69,9 @@
 \contentsline {subsection}{\numberline {3.8.3}Integração de Arquivos GeoJSON}{51}{subsection.3.8.3}%
 \contentsline {subsection}{\numberline {3.8.4}Responsabilidade sobre os Dados Geoespaciais}{52}{subsection.3.8.4}%
 \contentsline {section}{\numberline {3.9}Conteinerização e Ambiente de Execução}{52}{section.3.9}%
-\contentsline {subsection}{\numberline {3.9.1}Conteinerização do Back-end}{53}{subsection.3.9.1}%
+\contentsline {subsection}{\numberline {3.9.1}Conteinerização da Aplicação}{53}{subsection.3.9.1}%
 \contentsline {subsection}{\numberline {3.9.2}Configuração por Variáveis de Ambiente}{53}{subsection.3.9.2}%
-\contentsline {subsection}{\numberline {3.9.3}Ambientes de Desenvolvimento e Produção}{53}{subsection.3.9.3}%
+\contentsline {subsection}{\numberline {3.9.3}Ambientes de Desenvolvimento e Produção}{54}{subsection.3.9.3}%
 \contentsline {subsection}{\numberline {3.9.4}Implantação em Ambiente de Nuvem}{54}{subsection.3.9.4}%
 \contentsline {section}{\numberline {3.10}Procedimentos de Verificação}{55}{section.3.10}%
 \contentsline {subsection}{\numberline {3.10.1}Avaliação Exploratória com Usuários}{56}{subsection.3.10.1}%

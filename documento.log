@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.1)  4 DEC 2026 18:40
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.1)  4 DEC 2026 18:55
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1505,17 +1505,17 @@ Package pdftex.def Info: figuras/editor-geojson.png  used on input line 120.
 <figuras/implantacao-vercel.png, id=2317, 1438.6247pt x 690.32906pt>
 File: figuras/implantacao-vercel.png Graphic file (type png)
 <use figuras/implantacao-vercel.png>
-Package pdftex.def Info: figuras/implantacao-vercel.png  used on input line 136.
+Package pdftex.def Info: figuras/implantacao-vercel.png  used on input line 138.
 (pdftex.def)             Requested size: 351.51125pt x 168.67389pt.
 <figuras/implantacao-railway.png, id=2318, 1440.13031pt x 687.31781pt>
 File: figuras/implantacao-railway.png Graphic file (type png)
 <use figuras/implantacao-railway.png>
-Package pdftex.def Info: figuras/implantacao-railway.png  used on input line 140.
+Package pdftex.def Info: figuras/implantacao-railway.png  used on input line 142.
 (pdftex.def)             Requested size: 353.41734pt x 168.67226pt.
 <figuras/implantacao-docker.png, id=2319, 1444.64719pt x 688.82344pt>
 File: figuras/implantacao-docker.png Graphic file (type png)
 <use figuras/implantacao-docker.png>
-Package pdftex.def Info: figuras/implantacao-docker.png  used on input line 144.
+Package pdftex.def Info: figuras/implantacao-docker.png  used on input line 146.
 (pdftex.def)             Requested size: 353.75429pt x 168.67387pt.
  [65 <./figuras/editor-geojson.png>] [66 <./figuras/implantacao-vercel.png> <./figuras/implantacao-railway.png> <./figuras/implantacao-docker.png>] [67] [68]
 Overfull \hbox (14.64105pt too wide) in paragraph at lines 355--356
@@ -1557,15 +1557,15 @@ L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 36097 strings out of 467867
- 644471 string characters out of 5428402
- 1314009 words of memory out of 5000000
+ 36094 strings out of 467867
+ 644441 string characters out of 5428402
+ 1315012 words of memory out of 5000000
  63696 multiletter control sequences out of 15000+600000
- 716503 words of font info for 434 fonts, out of 8000000 for 9000
+ 716278 words of font info for 432 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  99i,13n,120p,2618b,1243s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\walis\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1000.pk> <C:\Users\walis\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1095.pk> <C:\Users\walis\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmbi8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on documento.pdf (80 pages, 9590162 bytes).
+Output written on documento.pdf (80 pages, 9590170 bytes).
 PDF statistics:
  2910 PDF objects out of 2984 (max. 8388607)
  277 named destinations out of 1000 (max. 500000)

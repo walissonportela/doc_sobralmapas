@@ -128,7 +128,9 @@ O editor também oferece opções para desenhar retângulos e círculos, além d
 
 Após a integração das funcionalidades, o ``Sobral em Mapas'' foi disponibilizado em nuvem com cliente e servidor separados. O \textit{front-end} em React foi publicado na Vercel\footnote{A versão publicada da plataforma está disponível para acesso em: \url{https://sobral-em-mapas.vercel.app/}.} a partir do processo de compilação do Vite, enquanto o \textit{back-end} em Laravel foi implantado no Railway para executar a API. Os componentes comunicam-se por endereços definidos em variáveis de ambiente e podem ser atualizados de~modo~independente.
 
-Para o desenvolvimento e a execução local, utilizou-se o Docker para organizar o servidor de aplicação, o banco de dados e os serviços auxiliares em contêineres. Essa configuração padroniza o ambiente e facilita as rotinas de desenvolvimento e verificação. A Figura~\ref{fig:implantacao-ambientes} reúne os três ambientes utilizados: a publicação do \textit{front-end} na Vercel, a execução da API no Railway e a organização dos contêineres~no~Docker.
+Para o desenvolvimento e a execução local, utilizou-se o Docker Compose para organizar o \textit{front-end}, o \textit{back-end}, o banco de dados MySQL e o phpMyAdmin em contêineres. Essa configuração permite iniciar os componentes de forma conjunta, preservando a separação de suas responsabilidades, além de padronizar o ambiente e facilitar as rotinas de desenvolvimento e verificação das funcionalidades da plataforma.
+
+A organização desses ambientes favorece a manutenção e a atualização independente dos componentes. Entretanto, o consumo de camadas WMS permanece condicionado à disponibilidade do GeoServer externo, enquanto os arquivos GeoJSON requerem armazenamento persistente na hospedagem, embora reduzam a dependência exclusiva dos serviços WMS. A Figura~\ref{fig:implantacao-ambientes} apresenta a publicação do \textit{front-end} na Vercel, a execução da API no Railway e a organização do ambiente local com Docker.
 
 \begin{figure}[!htbp]
     \centering
@@ -147,8 +149,6 @@ Para o desenvolvimento e a execução local, utilizou-se o Docker para organizar
     \label{fig:implantacao-ambientes}
     \fonte{Elaborado pelo autor.}
 \end{figure}
-
-A utilização desses ambientes evidencia a separação entre a publicação da interface, a execução dos serviços administrativos e a preparação do ambiente local. Essa organização favorece a manutenção e a atualização independente dos componentes. Por outro lado, o consumo de camadas WMS continua condicionado à disponibilidade do GeoServer externo, enquanto a gestão dos arquivos GeoJSON requer configurações adequadas de armazenamento persistente na hospedagem. A possibilidade de utilizar GeoJSON armazenado pela aplicação reduz a dependência exclusiva dos serviços WMS.
 
 \FloatBarrier
 \section{Atendimento aos Requisitos}
