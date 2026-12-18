@@ -25,44 +25,44 @@ Reallocating 'global_strs' (item size: 1) to 4000000 items.
 | Em caso de dúvidas ou problemas com este estilo procure |
 | http://www.abntex.net.br/                               |
 +---------------------------------------------------------+
-You've used 32 entries,
+You've used 33 entries,
             6714 wiz_defined-function locations,
-            1414 strings with 16083 characters,
-and the built_in function-call counts, 47568 in all, are:
-= -- 5863
-> -- 663
-< -- 1396
-+ -- 1679
-- -- 205
-* -- 2823
-:= -- 5783
-add.period$ -- 150
-call.type$ -- 34
-change.case$ -- 259
-chr.to.int$ -- 54
-cite$ -- 27
-duplicate$ -- 5018
-empty$ -- 1851
-format.name$ -- 1002
-if$ -- 9383
+            1423 strings with 16318 characters,
+and the built_in function-call counts, 49682 in all, are:
+= -- 6145
+> -- 678
+< -- 1473
++ -- 1761
+- -- 210
+* -- 2939
+:= -- 6031
+add.period$ -- 156
+call.type$ -- 35
+change.case$ -- 266
+chr.to.int$ -- 55
+cite$ -- 28
+duplicate$ -- 5278
+empty$ -- 1917
+format.name$ -- 1025
+if$ -- 9776
 int.to.chr$ -- 5
 int.to.str$ -- 3
-missing$ -- 528
-newline$ -- 156
-num.names$ -- 135
-pop$ -- 599
+missing$ -- 546
+newline$ -- 162
+num.names$ -- 140
+pop$ -- 625
 preamble$ -- 1
-purify$ -- 109
+purify$ -- 112
 quote$ -- 0
-skip$ -- 5359
+skip$ -- 5619
 stack$ -- 1
-substring$ -- 1996
-swap$ -- 1806
-text.length$ -- 33
+substring$ -- 2093
+swap$ -- 1897
+text.length$ -- 34
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 4
 warning$ -- 0
-while$ -- 194
+while$ -- 201
 width$ -- 0
-write$ -- 449
+write$ -- 466

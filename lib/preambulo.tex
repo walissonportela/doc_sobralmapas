@@ -47,6 +47,28 @@
 \usepackage{placeins}
 \usepackage{needspace}
 \usepackage{microtype}        % Melhora justificação e reduz linhas curtas (carregado após a fonte)
+\usepackage{listings}
+\renewcommand{\lstlistingname}{Código}
+
+\lstdefinestyle{trechosTCC}{
+    language=PHP,
+    basicstyle=\ttfamily\footnotesize,
+    columns=fullflexible,
+    keepspaces=true,
+    showstringspaces=false,
+    breaklines=true,
+    breakatwhitespace=false,
+    captionpos=t,
+    frame=single,
+    framerule=0.4pt,
+    aboveskip=0.6\baselineskip,
+    belowskip=0.3\baselineskip,
+    literate={á}{{\'a}}1 {à}{{\`a}}1 {ã}{{\~a}}1
+             {â}{{\^a}}1 {é}{{\'e}}1 {ê}{{\^e}}1
+             {í}{{\'i}}1 {ó}{{\'o}}1 {ô}{{\^o}}1
+             {õ}{{\~o}}1 {ú}{{\'u}}1 {ç}{{\c{c}}}1
+             {Á}{{\'A}}1 {É}{{\'E}}1 {Ç}{{\c{C}}}1
+}
 
 % ====================================================================
 % Ajustes globais de diagramação (sempre após lib/ufctex)

@@ -1,34 +1,51 @@
 \chapter{Fundamentação Teórica}
 \label{cap:fundamentacao-teorica}
 
-Este capítulo apresenta os fundamentos conceituais e tecnológicos relacionados ao desenvolvimento da plataforma ``Sobral em Mapas''. Inicialmente, são apresentados os Sistemas de Informação Geográfica (SIG), os modelos de dados geoespaciais, as aplicações WebGIS e os padrões de interoperabilidade, incluindo os serviços Web Map Service (WMS), Web Feature Service (WFS) e Web Map Tile Service (WMTS), além do formato GeoJSON. Em seguida, são discutidos conceitos de arquitetura de \textit{software} e as principais tecnologias utilizadas na solução. Por fim, são apresentados os fundamentos da conteinerização, da computação em nuvem, da responsividade e da usabilidade, além de trabalhos relacionados que contribuem para contextualizar a proposta desenvolvida.
+Este capítulo apresenta os fundamentos conceituais e tecnológicos relacionados ao desenvolvimento da plataforma ``Sobral em Mapas''. Inicialmente, são apresentados os Sistemas de Informação Geográfica (SIG), os modelos de dados geoespaciais, as aplicações WebGIS e os padrões de interoperabilidade, incluindo os serviços \textit{Web Map Service} (WMS), \textit{Web Feature Service} (WFS) e \textit{Web Map Tile Service} (WMTS), além do formato GeoJSON. Em seguida, são discutidos conceitos de arquitetura de \textit{software} e as principais tecnologias utilizadas na solução. Por fim, são abordados os fundamentos da conteinerização, da computação em nuvem, da responsividade e da usabilidade, além de trabalhos relacionados que contribuem para contextualizar a proposta desenvolvida.
 
 \section{Sistemas de Informação Geográfica}
 \label{sec:sig}
 
-Os Sistemas de Informação Geográfica (SIG), denominados em inglês \textit{Geographic Information Systems} (GIS), são sistemas computacionais utilizados para armazenar, organizar, manipular, analisar e representar informações associadas a localizações geográficas \cite{Silva2013}. \glsunset{SIG}\glsunset{GIS} A utilização de informações georreferenciadas permite relacionar diferentes conjuntos de dados e identificar padrões que nem sempre são evidentes em tabelas ou documentos textuais. Entre as operações realizadas pelos \gls{SIG} estão a consulta espacial, a sobreposição de camadas, a identificação de feições e a realização de medições. Esses recursos tornam os sistemas relevantes tanto para atividades técnicas quanto para o planejamento e a gestão territorial.
+Os Sistemas de Informação Geográfica (SIG)\glsunset{SIG} são sistemas computacionais utilizados para armazenar, organizar, manipular, analisar e representar informações associadas a localizações geográficas \cite{Silva2013}. Esses sistemas permitem relacionar a posição espacial dos elementos aos seus atributos descritivos, oferecendo recursos de consulta, identificação de feições e realização de medições. Entre suas principais características está a organização das informações em camadas geográficas, conforme ilustrado na Figura \ref{fig:sobreposicao-camadas}.
+
+\begin{figure}[!htb]
+    \centering
+    \caption{Sobreposição de camadas de informações geográficas em um SIG}
+    \includegraphics[width=0.50\textwidth]{figuras/sobreposicao-camadas.png}
+    \label{fig:sobreposicao-camadas}
+    \fonte{Imagem disponibilizada em \citeonline{SantosFilhoArquiteturaSIG}.}
+\end{figure}
+
+\FloatBarrier
+
+A organização das informações em camadas permite representar diferentes características de uma mesma região, como vias, uso da terra, limites territoriais, hidrografia e elevação. A sobreposição desses elementos possibilita relacionar diferentes conjuntos de dados conforme as necessidades de consulta, contribuindo para atividades de análise espacial, planejamento urbano e gestão territorial.
 
 \subsection{Dados Vetoriais e Matriciais}
 \label{sec:dados-geoespaciais}
 
-Os dados geográficos podem ser representados por modelos vetoriais e matriciais. No modelo vetorial, os elementos são descritos por pontos, linhas e polígonos. Os pontos representam locais como escolas e unidades de saúde; as linhas representam vias, redes e trajetos; enquanto os polígonos delimitam bairros, áreas administrativas e outras regiões. Além da geometria, as feições vetoriais podem conter atributos como nome, endereço e categoria, associando informações descritivas aos elementos representados no mapa.
+Os dados geográficos podem ser representados por modelos vetoriais e matriciais. No modelo vetorial, os elementos são descritos por pontos, linhas e polígonos. Os pontos representam locais como escolas e unidades de saúde, enquanto as linhas descrevem vias, redes e trajetos, e os polígonos delimitam bairros, áreas administrativas e outras regiões. Além da geometria, as feições vetoriais podem conter atributos como nome, endereço e categoria, associando informações descritivas aos elementos representados no mapa. A Figura~\ref{fig:dados-vetoriais-matriciais} apresenta uma comparação entre os modelos vetorial e matricial.
 
-A representação dessas geometrias baseia-se em coordenadas espaciais interpretadas conforme um sistema de referência. Um ponto pode ser definido por um par de coordenadas, como longitude e latitude, enquanto as linhas são formadas por sequências de posições conectadas. Os polígonos, por sua vez, utilizam coordenadas que delimitam contornos fechados, representando a extensão de uma área geográfica. Essas estruturas podem ser armazenadas em formatos como o GeoJSON, que utiliza a notação JSON para organizar geometrias e atributos associados. Esse formato facilita o intercâmbio de informações entre aplicações e permite representar diferentes tipos de feições geográficas \cite{RFC7946}.
-
-O modelo matricial, também denominado \textit{raster}, representa o espaço por meio de uma matriz de células ou pixels, aos quais são associados valores referentes às características da área representada. Imagens de satélite, fotografias aéreas e modelos digitais de elevação são exemplos desse tipo de representação. Em aplicações geográficas, os modelos vetorial e matricial são frequentemente utilizados de maneira complementar, permitindo combinar mapas de base matriciais com camadas temáticas de equipamentos públicos, limites territoriais ou redes de transporte. A Figura \ref{fig:dados-vetoriais-matriciais} apresenta uma comparação entre essas formas de representação.
-
-\begin{figure}[htb]
+\begin{figure}[!htb]
     \centering
     \caption{Representação dos modelos de dados vetoriais e matriciais}
-    \includegraphics[width=0.80\textwidth]{figuras/dados-vetoriais-matriciais.pdf}
+    \includegraphics[width=0.68\textwidth]{figuras/dados-vetoriais-matriciais.pdf}
     \label{fig:dados-vetoriais-matriciais}
     \fonte{Elaborado pelo autor.}
 \end{figure}
 
+\FloatBarrier
+
+A representação dessas geometrias baseia-se em coordenadas espaciais interpretadas conforme um sistema de referência. Um ponto pode ser definido por um par de coordenadas, como longitude e latitude, enquanto as linhas são formadas por sequências de posições conectadas. Os polígonos utilizam contornos fechados para delimitar áreas geográficas. Essas estruturas podem ser armazenadas em formatos como o GeoJSON, que associa geometrias aos atributos das feições e facilita o intercâmbio de dados vetoriais entre aplicações \cite{RFC7946}.
+
+\begin{samepage}
+O modelo matricial, também denominado \textit{raster}, representa o espaço por meio de uma matriz de células ou pixels, aos quais são associados valores referentes às características da área representada. Imagens de satélite, fotografias aéreas e modelos digitais de elevação são exemplos desse tipo de representação. Em aplicações geográficas, os modelos vetorial e matricial são frequentemente utilizados de maneira complementar, permitindo combinar mapas de base matriciais com camadas temáticas de equipamentos públicos, limites territoriais ou redes de transporte.
+\par
+\end{samepage}
+
 \subsection{Sistemas de Referência Espacial}
 \label{sec:sistemas-referencia}
 
-Para que dados provenientes de diferentes fontes possam ser apresentados corretamente em uma mesma visualização cartográfica, é necessário estabelecer como suas coordenadas correspondem à superfície terrestre. Os sistemas de referência espacial definem os parâmetros utilizados para interpretar essas coordenadas, considerando aspectos como o sistema de coordenadas, o datum geodésico e, quando aplicável, a projeção cartográfica. Nos sistemas de coordenadas geográficas, as posições são expressas por latitude e longitude, geralmente em graus, enquanto os sistemas projetados utilizam coordenadas planas, frequentemente representadas em metros \cite{QGISCoordenadas2025}. A Figura \ref{fig:coordenadas-geograficas} ilustra a organização das coordenadas geográficas a partir dos paralelos e meridianos distribuídos sobre a superfície terrestre.
+Para que dados provenientes de diferentes fontes possam ser apresentados corretamente em uma mesma visualização cartográfica, é necessário estabelecer como suas coordenadas correspondem à superfície terrestre. Os sistemas de referência espacial definem os parâmetros utilizados para interpretar essas coordenadas, considerando aspectos como o sistema de coordenadas, o \textit{datum} geodésico e, quando aplicável, a projeção cartográfica. Nos sistemas de coordenadas geográficas, as posições são expressas por latitude e longitude, geralmente em graus, enquanto os sistemas projetados utilizam coordenadas planas, frequentemente representadas em metros \cite{QGISCoordenadas2025}. A Figura~\ref{fig:coordenadas-geograficas} ilustra a organização das coordenadas geográficas a partir dos paralelos e meridianos distribuídos sobre a superfície terrestre.
 
 \begin{figure}[htb]
     \centering
@@ -38,12 +55,17 @@ Para que dados provenientes de diferentes fontes possam ser apresentados correta
     \fonte{Imagem disponibilizada em \citeonline{QGISCoordenadas2025}.}
 \end{figure}
 
-Quando referências espaciais distintas não são tratadas adequadamente, camadas de uma mesma região podem apresentar deslocamentos ou incompatibilidades. Nesse contexto, identificar o sistema de referência e realizar as transformações necessárias contribui para o alinhamento correto entre as camadas. Em aplicações \gls{WebGIS} e arquivos GeoJSON, utiliza-se amplamente o sistema geodésico World Geodetic System 1984 (WGS 84), associado ao sistema de referência geográfica identificado pelo código \texttt{EPSG:4326}. No formato GeoJSON, as posições são representadas por coordenadas de longitude e latitude, conforme a especificação RFC 7946 \cite{RFC7946}, favorecendo o intercâmbio e a visualização de dados geográficos provenientes de diferentes fontes.
+\FloatBarrier
+
+\begin{samepage}
+Quando referências espaciais distintas não são tratadas adequadamente, camadas de uma mesma região podem apresentar deslocamentos ou incompatibilidades. Nesse contexto, identificar o sistema de referência e realizar as transformações necessárias contribui para o alinhamento correto entre as camadas. Em aplicações \gls{WebGIS} e arquivos GeoJSON, utiliza-se amplamente o sistema geodésico \textit{World Geodetic System 1984} (WGS 84), associado ao sistema de referência de coordenadas geográficas identificado pelo código \texttt{EPSG:4326}. No formato GeoJSON, as posições seguem o WGS 84 e são expressas na ordem longitude e latitude, conforme a especificação RFC 7946 \cite{RFC7946}. A adoção dessa referência favorece o intercâmbio de dados geográficos provenientes de diferentes fontes.
+\par
+\end{samepage}
 
 \section{Sistemas de Informação Geográfica na Web}
 \label{sec:webgis}
 
-O avanço das tecnologias da Internet e dos navegadores possibilitou a oferta de funcionalidades geográficas diretamente na \textit{web}, favorecendo o desenvolvimento dos Sistemas de Informação Geográfica na Web, conhecidos como WebGIS \cite{Silva2013}. \glsunset{WebGIS} Essas aplicações permitem acessar mapas e informações espaciais sem a necessidade de instalar programas especializados, oferecendo recursos como navegação cartográfica, controle de \textit{zoom}, ativação de camadas temáticas, filtragem e consulta detalhada de dados geográficos.
+O avanço das tecnologias da Internet e dos navegadores possibilitou a oferta de funcionalidades geográficas diretamente na \textit{web}, favorecendo o desenvolvimento dos Sistemas de Informação Geográfica na \textit{Web}, conhecidos como WebGIS \cite{Silva2013}. \glsunset{WebGIS} Essas aplicações permitem acessar mapas e informações espaciais sem a necessidade de instalar programas especializados, oferecendo recursos como navegação cartográfica, controle de zoom, ativação de camadas temáticas, filtragem e consulta detalhada de dados geográficos.
 
 As plataformas \gls{WebGIS}, entretanto, não substituem os programas tradicionais de geoprocessamento, que continuam relevantes para edição avançada, produção cartográfica e análise espacial. Sua principal contribuição está na ampliação do acesso e do compartilhamento das informações geográficas \cite{BastosCamboim2022}. Essas aplicações também podem distribuir responsabilidades entre diferentes componentes, permitindo que o armazenamento e a disponibilização dos dados ocorram no servidor, enquanto a visualização cartográfica e as interações com o mapa ocorrem no navegador \cite{VinuezaMartinez2024}.
 
@@ -52,12 +74,15 @@ As plataformas \gls{WebGIS}, entretanto, não substituem os programas tradiciona
 
 Na Administração Pública, as plataformas \gls{WebGIS} permitem reunir dados de mobilidade urbana, saúde, educação, infraestrutura e organização territorial em uma mesma interface cartográfica. Essa integração apoia a consulta e o planejamento municipal, além de ampliar o acesso aos dados geográficos por cidadãos, estudantes, pesquisadores e profissionais interessados no território \cite{Alcantara2015,Marotta2020}.
 
+\begin{samepage}
 Entretanto, a utilidade dessas plataformas não depende apenas das funcionalidades oferecidas, mas também da qualidade e atualização dos dados geográficos, da organização dos metadados e da disponibilidade dos serviços utilizados. Dessa forma, a interoperabilidade entre os componentes e o gerenciamento adequado das informações tornam-se importantes para manter a consistência e a confiabilidade dos dados apresentados.
+\par
+\end{samepage}
 
 \section{Interoperabilidade e Padrões Geoespaciais}
 \label{sec:interoperabilidade}
 
-Uma plataforma geográfica pode integrar diferentes tecnologias responsáveis pelo armazenamento, processamento e visualização das informações espaciais, tornando necessária a interoperabilidade entre seus componentes. Nesse contexto, o \textit{Open Geospatial Consortium} (OGC) estabelece padrões que facilitam a comunicação entre servidores de mapas, aplicações clientes e ferramentas de geoprocessamento, reduzindo a dependência de tecnologias específicas \cite{OGCWMS,OGCWFS,OGCWMTS}.\glsunset{OGC} Entre esses padrões estão o WMS, o WFS e o WMTS, que oferecem diferentes formas de acesso às informações geoespaciais. Além dos serviços, formatos como o GeoJSON permitem representar e compartilhar dados geográficos entre aplicações, sem depender necessariamente de um servidor de mapas \cite{RFC7946}.
+Uma plataforma geográfica pode integrar diferentes tecnologias responsáveis pelo armazenamento, processamento e visualização das informações espaciais, tornando necessária a interoperabilidade entre seus componentes. Nesse contexto, o \textit{Open Geospatial Consortium} (OGC) estabelece padrões que facilitam a comunicação entre servidores de mapas, aplicações clientes e ferramentas de geoprocessamento, reduzindo a dependência de tecnologias específicas \cite{OGCWMS,OGCWFS,OGCWMTS}.\glsunset{OGC} Entre esses padrões estão o WMS, o WFS e o WMTS, que oferecem diferentes formas de acesso às informações geoespaciais. Além dos serviços, formatos como o GeoJSON complementam essas alternativas ao permitir o intercâmbio de dados vetoriais entre aplicações \cite{RFC7946}.
 
 \subsection{Web Map Service}
 \label{sec:wms}
@@ -67,12 +92,62 @@ O \textit{Web Map Service} (WMS) estabelece uma interface padronizada para a obt
 \subsection{Web Feature Service e GeoJSON}
 \label{sec:wfs}
 
-O \textit{Web Feature Service} (WFS) permite acessar diretamente feições geográficas e seus atributos, diferentemente do \gls{WMS}, que fornece principalmente representações cartográficas \cite{OGCWFS}. \glsunset{WFS} Por meio desse serviço, pontos, linhas e polígonos podem ser consultados e transferidos ao cliente, possibilitando operações de seleção, filtragem e análise espacial. Entre os formatos utilizados para representar essas informações está o GeoJSON, padronizado pelo RFC 7946, que utiliza a estrutura \gls{JSON} para organizar geometrias e atributos descritivos \cite{RFC7946}. Embora possa ser empregado como formato de resposta em determinadas implementações de \gls{WFS}, o GeoJSON não constitui um serviço geoespacial, podendo ser armazenado em arquivos e utilizado diretamente por aplicações cartográficas. Essa característica permite representar, compartilhar e manipular informações vetoriais sem depender necessariamente de um servidor de mapas.
+O \textit{Web Feature Service} (WFS) permite acessar diretamente feições geográficas e seus atributos, diferentemente do \gls{WMS}, que fornece principalmente representações cartográficas \cite{OGCWFS}. \glsunset{WFS} Por meio desse serviço, pontos, linhas e polígonos podem ser consultados e transferidos ao cliente, possibilitando operações de seleção, filtragem e análise espacial. Entre os formatos de representação dessas informações está o GeoJSON, padronizado pelo RFC 7946, que utiliza a estrutura \gls{JSON} para organizar geometrias e atributos descritivos \cite{RFC7946}.
+
+Embora possa ser empregado como formato de resposta em determinadas implementações de \gls{WFS}, o GeoJSON não constitui um serviço geoespacial, podendo ser armazenado em arquivos e utilizado diretamente por aplicações cartográficas. Sua estrutura permite reunir feições em coleções, associando a representação espacial aos atributos de cada elemento. A Tabela \ref{tab:estrutura-geojson} apresenta os principais elementos de uma coleção de feições, conforme a especificação do formato.
+
+\begin{table}[!htbp]
+    \captionsetup{width=15cm}
+    \Caption{\label{tab:estrutura-geojson} Principais elementos de uma coleção de feições GeoJSON}
+    \IBGEtab{}{
+        \begin{tabular}{
+            >{\raggedright\arraybackslash}p{4.1cm}
+            >{\raggedright\arraybackslash}p{4.4cm}
+            >{\raggedright\arraybackslash}p{4.6cm}
+        }
+            \toprule
+            \textbf{Elemento} &
+            \textbf{Finalidade} &
+            \textbf{Exemplo ou conteúdo} \\
+            \midrule \midrule
+
+            \texttt{FeatureCollection} &
+            Agrupar feições geográficas &
+            Lista de feições em \texttt{features} \\
+            \midrule
+
+            \texttt{Feature} &
+            Representar uma feição individual &
+            Objeto com geometria e propriedades \\
+            \midrule
+
+            \texttt{geometry} &
+            Definir a representação espacial &
+            \texttt{Point}, \texttt{LineString} ou \texttt{Polygon} \\
+            \midrule
+
+            \texttt{coordinates} &
+            Especificar posições em geometrias como pontos, linhas e polígonos &
+            Longitude e latitude \\
+            \midrule
+
+            \texttt{properties} &
+            Associar atributos à feição &
+            Nome, endereço e categoria \\
+
+            \bottomrule
+        \end{tabular}
+    }{
+        \fonte{Elaborado pelo autor com base em \citeonline{RFC7946}.}
+    }
+\end{table}
+
+\FloatBarrier
 
 \subsection{Web Map Tile Service}
 \label{sec:wmts}
 
-O \textit{Web Map Tile Service} (WMTS) disponibiliza representações cartográficas organizadas em mosaicos de imagens, denominados \textit{tiles}, distribuídos em matrizes associadas a níveis de escala predefinidos \cite{OGCWMTS}. \glsunset{WMTS} Essa organização permite solicitar apenas os mosaicos necessários à área visualizada, favorecendo o reaproveitamento das imagens por mecanismos de \textit{cache}. Diferentemente do \gls{WMS}, que permite solicitar mapas para extensões geográficas definidas pelo cliente, o \gls{WMTS} utiliza matrizes e níveis de escala preestabelecidos, facilitando o acesso e o reaproveitamento dos mosaicos cartográficos.
+O \textit{Web Map Tile Service} (WMTS) disponibiliza representações cartográficas organizadas em mosaicos de imagens, denominados \textit{tiles}, distribuídos em matrizes associadas a níveis de escala predefinidos \cite{OGCWMTS}. \glsunset{WMTS} Essa organização permite solicitar apenas os mosaicos necessários à área visualizada, favorecendo o reaproveitamento das imagens por mecanismos de \textit{cache}. Diferentemente do \gls{WMS}, que permite solicitar mapas para extensões geográficas definidas pelo cliente, o \gls{WMTS} utiliza matrizes e níveis de escala preestabelecidos, de modo que cada solicitação identifica os mosaicos correspondentes à região e à escala de visualização.
 
 A Tabela \ref{tab:comparativo-ogc} sintetiza as principais características dos serviços apresentados.
 
@@ -129,67 +204,31 @@ A Tabela \ref{tab:comparativo-ogc} sintetiza as principais características dos 
     }
 \end{table}
 
-Embora esses padrões ofereçam diferentes formas de acesso às informações geográficas, o ``Sobral em Mapas'' utiliza o \gls{WMS} para consumir camadas publicadas pelo GeoServer e também oferece suporte a arquivos GeoJSON. Esse formato permite disponibilizar dados vetoriais armazenados pela própria aplicação, incluindo feições produzidas pelas ferramentas de desenho, sem exigir a utilização do \gls{WFS}. Dessa forma, a plataforma reúne diferentes alternativas para o carregamento e a visualização das informações geoespaciais.
+\FloatBarrier
+
+Entre as alternativas apresentadas, o ``Sobral em Mapas'' utiliza o \gls{WMS} para consumir camadas publicadas pelo GeoServer e oferece suporte a arquivos GeoJSON, incluindo feições produzidas pelas ferramentas de desenho. Os serviços \gls{WFS} e \gls{WMTS} são abordados nesta seção como referências de interoperabilidade, enquanto as formas de integração adotadas pela plataforma são detalhadas na metodologia.
 
 \section{Arquitetura de Software em Aplicações Web}
 \label{sec:arquitetura-software}
 
 A arquitetura de \textit{software} estabelece a organização dos principais componentes de um sistema, definindo suas responsabilidades e formas de comunicação \cite{Bass2021}. Essas decisões influenciam aspectos como manutenção, evolução, implantação e integração entre diferentes tecnologias, tornando importante considerar as características e os requisitos da aplicação na escolha da abordagem arquitetural mais adequada ao projeto.
 
-\subsection{Arquitetura Monolítica e Arquitetura Desacoplada}
+\subsection{Arquitetura Desacoplada}
 \label{sec:arquiteturas-web}
 
-Na arquitetura monolítica, os diferentes módulos do sistema são reunidos em uma aplicação principal, geralmente desenvolvida e implantada como uma única unidade. Essa abordagem pode simplificar a organização inicial de projetos menores, pois concentra as funcionalidades e reduz a necessidade de comunicação entre serviços independentes. Entretanto, conforme a aplicação cresce, o aumento das dependências internas pode dificultar a manutenção, a implementação de alterações e os processos de implantação.
+A arquitetura desacoplada distribui responsabilidades entre componentes que se comunicam por interfaces bem definidas. Em aplicações \textit{web}, essa separação ocorre frequentemente entre o \textit{front-end}, responsável pela interface e pela interação com o usuário, e o \textit{back-end}, que concentra as regras de negócio, a persistência e os mecanismos de segurança. Em sistemas geoespaciais, essa organização também pode envolver servidores de mapas e outras fontes de dados, responsáveis por fornecer as informações utilizadas na visualização cartográfica. A Figura~\ref{fig:arquitetura-desacoplada} ilustra essa separação de responsabilidades e a comunicação entre os principais componentes de uma aplicação geográfica.
 
-A arquitetura desacoplada, por sua vez, distribui responsabilidades entre componentes que se comunicam por interfaces bem definidas. Em aplicações \textit{web}, essa separação ocorre frequentemente entre o \textit{front-end}, responsável pela interface e interação com o usuário, e o \textit{back-end}, que concentra as regras de negócio, a persistência e os mecanismos de segurança. Em sistemas geoespaciais, essa organização também pode envolver servidores de mapas e outras fontes de dados, responsáveis por fornecer as informações utilizadas na visualização cartográfica.
+\begin{figure}[htb]
+    \centering
+    \caption{Representação conceitual de uma arquitetura desacoplada}
+    \includegraphics[width=0.80\textwidth]{figuras/arquitetura-desacoplada.pdf}
+    \label{fig:arquitetura-desacoplada}
+    \fonte{Elaborado pelo autor.}
+\end{figure}
 
-Essa separação pode favorecer a manutenção e a evolução dos componentes, permitindo que determinadas alterações sejam realizadas de maneira independente, desde que os contratos de comunicação sejam preservados. Por outro lado, uma arquitetura desacoplada exige maior atenção à configuração dos ambientes e à integração entre os serviços. A Tabela \ref{tab:comparativo-arquitetura} apresenta uma comparação sintética entre as duas abordagens arquiteturais.
+\FloatBarrier
 
-\begin{table}[htb]
-    \captionsetup{width=15cm}
-    \Caption{\label{tab:comparativo-arquitetura} Comparação entre arquitetura monolítica e desacoplada}
-    \IBGEtab{}{
-        \begin{tabular}{
-            >{\raggedright\arraybackslash}p{3.0cm}
-            >{\raggedright\arraybackslash}p{5.1cm}
-            >{\raggedright\arraybackslash}p{5.1cm}
-        }
-            \toprule
-            \textbf{Característica} &
-            \textbf{Monolítica} &
-            \textbf{Desacoplada} \\
-            \midrule \midrule
-
-            Organização &
-            Componentes reunidos em uma aplicação &
-            Responsabilidades distribuídas entre componentes \\
-            \midrule
-
-            Implantação &
-            Geralmente realizada como uma unidade &
-            Pode ocorrer de forma independente \\
-            \midrule
-
-            Comunicação &
-            Predominantemente interna &
-            Realizada por interfaces e protocolos \\
-            \midrule
-
-            Manutenção &
-            Alterações podem envolver diferentes módulos &
-            Favorece a separação das modificações \\
-            \midrule
-
-            Infraestrutura &
-            Pode apresentar menor complexidade inicial &
-            Pode exigir maior configuração e integração \\
-
-            \bottomrule
-        \end{tabular}
-    }{
-        \fonte{Elaborado pelo autor.}
-    }
-\end{table}
+Essa separação pode favorecer a manutenção e a evolução dos componentes, permitindo que determinadas alterações sejam realizadas de maneira independente, desde que os contratos de comunicação sejam preservados. Por outro lado, uma arquitetura desacoplada exige maior atenção à configuração dos ambientes e à integração entre os componentes, pois alterações nas interfaces de comunicação podem afetar o funcionamento de outras partes do sistema.
 
 \subsection{Single Page Application}
 \label{sec:spa}
@@ -201,11 +240,14 @@ Em aplicações cartográficas, o uso de uma \gls{SPA} permite manter o mapa, os
 \subsection{APIs e Arquitetura REST}
 \label{sec:api-rest}
 
-A comunicação entre componentes de uma arquitetura desacoplada pode ocorrer por meio de Interfaces de Programação de Aplicações (APIs), que definem operações e mecanismos para a troca de informações entre sistemas. Em aplicações \textit{web}, essa comunicação utiliza frequentemente o protocolo \gls{HTTP} e formatos estruturados, como \gls{JSON}, permitindo a integração entre componentes desenvolvidos com diferentes tecnologias.
+\begin{samepage}
+A comunicação entre componentes de uma arquitetura desacoplada pode ocorrer por meio de interfaces de programação de aplicações (APIs), que definem operações e mecanismos para a troca de informações entre sistemas. Em aplicações \textit{web}, essa comunicação utiliza frequentemente o protocolo \gls{HTTP} e formatos estruturados, como \gls{JSON}, permitindo a integração entre componentes desenvolvidos com diferentes tecnologias.
+\par
+\end{samepage}
 
-O \textit{Representational State Transfer} (REST) é um estilo arquitetural para sistemas distribuídos apresentado por \citeonline{Fielding2000}. \glsunset{REST} Entre seus princípios estão a separação entre cliente e servidor, a identificação de recursos e a realização de requisições independentes, sem que o servidor precise manter o estado da sessão entre elas. Esses princípios orientam a organização de APIs utilizadas para consultar e manipular recursos de uma aplicação.
+O \textit{Representational State Transfer} (REST) é um estilo arquitetural para sistemas distribuídos apresentado por \citeonline{Fielding2000}. \glsunset{REST} Entre seus princípios estão a separação entre cliente e servidor, a identificação de recursos e a realização de requisições independentes, de modo que cada requisição contenha as informações necessárias ao seu processamento, sem depender do estado de sessão armazenado no servidor. Esses princípios orientam a organização de APIs utilizadas para consultar e manipular recursos de uma aplicação.
 
-Nas APIs baseadas em \gls{HTTP}, métodos como \texttt{GET}, \texttt{POST}, \texttt{PUT}, \texttt{PATCH} e \texttt{DELETE} executam operações sobre os recursos. As respostas também utilizam códigos de estado para indicar o resultado das solicitações, sendo a família \texttt{2xx} geralmente associada ao sucesso, \texttt{4xx} a erros na requisição ou no acesso, e \texttt{5xx} a falhas no processamento pelo servidor.
+Nas APIs baseadas em \gls{HTTP}, métodos como \texttt{GET}, \texttt{POST}, \texttt{PUT}, \texttt{PATCH} e \texttt{DELETE} indicam as operações solicitadas pelo cliente sobre os recursos. As respostas também utilizam códigos de estado para indicar o resultado das solicitações, sendo a família \texttt{2xx} geralmente associada ao sucesso, \texttt{4xx} a erros na requisição ou no acesso, e \texttt{5xx} a falhas no processamento pelo servidor.
 
 \section{Tecnologias de Desenvolvimento da Plataforma}
 \label{sec:tecnologias}
@@ -225,14 +267,14 @@ Laravel é um \textit{framework} PHP que oferece recursos para o desenvolvimento
 \subsection{Banco de Dados MySQL}
 \label{sec:mysql}
 
-MySQL é um Sistema Gerenciador de Banco de Dados Relacional que organiza informações em tabelas relacionadas por chaves primárias e estrangeiras \cite{MySQL80}. Em uma plataforma \gls{WebGIS}, o MySQL pode armazenar usuários, perfis, categorias, subcategorias e metadados das camadas, enquanto os dados geográficos são disponibilizados por serviços especializados ou arquivos próprios. Essa separação permite distinguir a persistência dos registros administrativos do armazenamento e da disponibilização das informações cartográficas.
+MySQL é um sistema gerenciador de banco de dados relacional que organiza informações em tabelas relacionadas por chaves primárias e estrangeiras \cite{MySQL80}. Em uma plataforma \gls{WebGIS}, o MySQL pode armazenar usuários, perfis, categorias, subcategorias e metadados das camadas, enquanto os dados geográficos são disponibilizados por serviços especializados ou arquivos próprios. Essa separação permite distinguir a persistência dos registros administrativos do armazenamento e da disponibilização das informações cartográficas.
 
 \subsection{GeoServer}
 \label{sec:geoserver}
 
 GeoServer é um servidor de mapas de código aberto que permite publicar informações geoespaciais em padrões interoperáveis, como \gls{WMS} e \gls{WFS} \cite{GeoServerDocs}. Sua utilização possibilita separar a disponibilização cartográfica das operações administrativas, permitindo que serviços especializados forneçam as camadas geográficas enquanto outros componentes gerenciam usuários e metadados. Entretanto, quando essa infraestrutura é mantida externamente, o acesso às informações depende da disponibilidade e da configuração dos serviços publicados, tornando relevante prever alternativas de fornecimento dos dados geoespaciais.
 
-A Tabela \ref{tab:responsabilidades-tecnologias} sintetiza as responsabilidades das principais tecnologias e formatos apresentados.
+A Tabela \ref{tab:responsabilidades-tecnologias} sintetiza as principais tecnologias e formatos, relacionando suas responsabilidades ao contexto de utilização na plataforma.
 
 \begin{table}[!htbp]
     \captionsetup{width=15cm}
@@ -285,32 +327,43 @@ A Tabela \ref{tab:responsabilidades-tecnologias} sintetiza as responsabilidades 
     }
 \end{table}
 
+\FloatBarrier
+
 \section{Conteinerização e Computação em Nuvem}
 \label{sec:infraestrutura}
 
 Aplicações \textit{web} dependem de bibliotecas e configurações que podem variar entre os ambientes de desenvolvimento e produção, ocasionando incompatibilidades. Nesse contexto, a conteinerização permite padronizar esses ambientes ao reunir aplicações e suas dependências em contêineres isolados. O Docker é uma plataforma utilizada para construir e executar contêineres, cuja configuração pode ser definida por meio de um arquivo \texttt{Dockerfile} \cite{DockerContainers}. Já o Docker Compose permite organizar a execução conjunta de diferentes serviços, incluindo a configuração de redes, volumes e portas \cite{DockerCompose}.
 
-Em arquiteturas desacopladas, os componentes de uma aplicação podem ser hospedados de forma independente. A computação em nuvem oferece recursos computacionais disponibilizados por provedores externos \cite{MellGrance2011}, possibilitando a implantação de interfaces, APIs e outros serviços sem manter toda a infraestrutura localmente. No ``Sobral em Mapas'', esses conceitos fundamentam a organização do ambiente do \textit{back-end} e a implantação independente do \textit{front-end} e da API, conforme detalhado na Metodologia.
+Em arquiteturas desacopladas, os componentes de uma aplicação podem ser hospedados de forma independente. A computação em nuvem oferece recursos computacionais disponibilizados por provedores externos \cite{MellGrance2011}, possibilitando a implantação de interfaces, APIs e outros serviços sem manter toda a infraestrutura localmente. No ``Sobral em Mapas'', esses conceitos fundamentam a organização do ambiente local de execução da aplicação e a implantação independente do \textit{front-end} e do \textit{back-end}, conforme detalhado no capítulo de metodologia.
 
 \section{Responsividade e Usabilidade em Aplicações WebGIS}
 \label{sec:usabilidade}
 
-Aplicações \textit{web} são acessadas por dispositivos com diferentes tamanhos de tela e formas de interação, exigindo interfaces adaptáveis a essas condições. O desenvolvimento responsivo busca manter as funcionalidades acessíveis em computadores, tablets e dispositivos móveis, respeitando cada contexto. Nas plataformas \gls{WebGIS}, essa adaptação é especialmente importante, pois o mapa precisa compartilhar espaço com menus, painéis e ferramentas de navegação, sem comprometer a visualização e a interação com as informações geográficas.
+\begin{samepage}
+Aplicações \textit{web} são acessadas por dispositivos com diferentes tamanhos de tela e formas de interação, exigindo interfaces adaptáveis a essas condições. O desenvolvimento responsivo busca manter as funcionalidades acessíveis em computadores, \textit{tablets} e outros dispositivos móveis, respeitando cada contexto. Nas plataformas \gls{WebGIS}, essa adaptação é especialmente importante, pois o mapa precisa compartilhar espaço com menus, painéis e ferramentas de navegação, sem comprometer a visualização e a interação com as informações geográficas.
+\par
+\end{samepage}
 
 A organização visual também se relaciona à usabilidade, definida pela ISO 9241-11 com base na eficácia, na eficiência e na satisfação dos usuários em determinado contexto de uso \cite{ISO9241112018}. Em aplicações cartográficas, a clareza dos controles, a identificação das ferramentas e a organização das camadas facilitam o uso. Esses princípios orientam o desenvolvimento de interfaces mais compreensíveis e oferecem critérios que podem ser considerados na avaliação da experiência dos usuários.
 
-Para verificar esses atributos na prática, avaliações exploratórias de usabilidade costumam combinar a execução de tarefas representativas com questionários estruturados, baseados em escalas de concordância de cinco pontos e em questões abertas. Essa abordagem permite observar a conclusão das atividades propostas, identificar dificuldades recorrentes na interação e coletar percepções qualitativas que orientam melhorias na interface cartográfica pública e no ambiente administrativo da plataforma.
+A avaliação exploratória de usabilidade pode combinar a execução de tarefas representativas com a coleta de percepções dos usuários por meio de questionários. No contexto deste trabalho, essa abordagem contribui para identificar dificuldades de interação e oportunidades de aprimoramento tanto na interface cartográfica pública quanto no ambiente administrativo. Os procedimentos e instrumentos dessa avaliação são detalhados no capítulo de metodologia.
 
 \section{Trabalhos Relacionados}
 \label{sec:trabalhos-relacionados}
 
-O desenvolvimento de plataformas \gls{WebGIS} está presente em iniciativas voltadas à organização e disponibilização de informações geoespaciais. No cenário cearense, destaca-se o Fortaleza em Mapas, desenvolvido pelo Instituto de Pesquisa e Planejamento de Fortaleza (Ipplan Fortaleza), que reúne informações georreferenciadas do município em mapas temáticos. A plataforma oferece recursos de consulta, ativação de camadas, personalização de cores e opacidade, além da obtenção de dados em diferentes formatos \cite{IpplanFortalezaMapas}. Sua proposta de disponibilização de dados geográficos municipais serviu de inspiração inicial para o ``Sobral em Mapas''.
+O desenvolvimento de plataformas \gls{WebGIS} está presente em iniciativas voltadas à organização e disponibilização de informações geoespaciais. No cenário cearense, destaca-se o ``Fortaleza em Mapas'', desenvolvido pelo Instituto de Pesquisa e Planejamento de Fortaleza (Ipplan Fortaleza), que reúne informações georreferenciadas do município em mapas temáticos. A plataforma oferece recursos de consulta, ativação de camadas, personalização de cores e opacidade, além da obtenção de dados em diferentes formatos \cite{IpplanFortalezaMapas}. Sua proposta de disponibilização de dados geográficos municipais serviu de inspiração para a concepção e o desenvolvimento inicial da plataforma ``Sobral em Mapas''.
 
-Também voltado à gestão territorial municipal, o WebGENTE, apresentado por \citeonline{Marotta2020}, permite visualizar informações cadastrais do município de Bom Despacho. Desenvolvido com Leaflet e GeoServer, oferece recursos de consulta, pesquisa por atributos e controle de acesso por níveis de usuário, apresentando semelhanças com o ``Sobral em Mapas'' pelo uso de tecnologias abertas e pela aplicação no contexto municipal.
+\begin{samepage}
+Também voltado à gestão territorial municipal, o ``WebGENTE'', apresentado por \citeonline{Marotta2020}, permite visualizar informações cadastrais do município de Bom Despacho. Desenvolvido com Leaflet e GeoServer, oferece recursos de consulta, pesquisa por atributos e controle de acesso por níveis de usuário, apresentando semelhanças com o ``Sobral em Mapas'' pelo uso de tecnologias abertas e pela aplicação no contexto municipal.
+\par
+\end{samepage}
 
-Outra iniciativa é a plataforma Geoinfo, apresentada por \citeonline{Alcantara2015} e desenvolvida no âmbito da Embrapa, utilizando a região do Matopiba como exemplo. A solução contempla a organização e a disseminação de dados vetoriais e matriciais, demonstrando possibilidades de integração e compartilhamento de informações geográficas.
+\begin{samepage}
+Outra iniciativa é a plataforma ``Geoinfo'', apresentada por \citeonline{Alcantara2015} e desenvolvida no âmbito da Embrapa, utilizando a região do Matopiba como exemplo. A solução contempla a organização e a disseminação de dados vetoriais e matriciais, demonstrando possibilidades de integração e compartilhamento de informações geográficas.
+\par
+\end{samepage}
 
-Embora apresentem semelhanças, essas iniciativas possuem objetivos e contextos distintos. O ``Sobral em Mapas'' reúne visualização cartográfica, gestão administrativa de usuários e camadas, suporte a \gls{WMS} e GeoJSON e criação de feições no mapa, aplicando princípios de engenharia de \textit{software} em uma arquitetura desacoplada. A Tabela \ref{tab:trabalhos-relacionados} sintetiza as principais características comparadas entre essas soluções.
+Embora apresentem semelhanças quanto à utilização de tecnologias geoespaciais, essas iniciativas possuem objetivos, contextos de aplicação e funcionalidades distintos. A Tabela \ref{tab:trabalhos-relacionados} sintetiza as principais características dos trabalhos relacionados e da plataforma desenvolvida, considerando suas finalidades, fontes de dados e recursos disponibilizados aos usuários.
 
 \begin{table}[!htbp]
     \captionsetup{width=15cm}
@@ -359,7 +412,6 @@ Embora apresentem semelhanças, essas iniciativas possuem objetivos e contextos 
     }
 \end{table}
 
-\section{Considerações do Capítulo}
-\label{sec:consideracoes-fundamentacao}
+\FloatBarrier
 
-Os conceitos apresentados fundamentam o desenvolvimento do ``Sobral em Mapas''. Os SIG, as plataformas WebGIS e os padrões geoespaciais orientam o tratamento e a disponibilização das informações territoriais, enquanto a arquitetura desacoplada e as tecnologias estudadas sustentam a organização da aplicação. Esses fundamentos, aliados aos princípios de usabilidade e aos trabalhos relacionados, embasam a metodologia de desenvolvimento e avaliação apresentada no capítulo seguinte.
+A partir dessa comparação, o ``Sobral em Mapas'' caracteriza-se pela integração de recursos de visualização cartográfica, gerenciamento administrativo de usuários e camadas, suporte a \gls{WMS} e arquivos GeoJSON, além da criação e edição de feições diretamente no mapa. A proposta reúne essas funcionalidades em uma arquitetura desacoplada, aplicando princípios de engenharia de \textit{software} para favorecer a manutenção, a integração e a evolução dos componentes. Os procedimentos adotados para concretizar essa proposta são apresentados no capítulo seguinte.

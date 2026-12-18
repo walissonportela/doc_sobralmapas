@@ -18,7 +18,7 @@ O ``Sobral em Mapas'' consiste em uma plataforma WebGIS destinada à consulta, o
 
 A interface organiza o mapa como elemento central, acompanhado por um cabeçalho superior, um painel lateral recolhível e ferramentas de interação cartográfica. Na Figura~\ref{fig:interface-principal}, as camadas de bairros e instituições de ensino aparecem sobrepostas, combinando polígonos e marcadores geográficos. A visualização utiliza React e Leaflet, com dados disponibilizados pela API Laravel e suporte a serviços WMS e arquivos GeoJSON armazenados na aplicação.
 
-O painel lateral reúne a seleção de camadas, as legendas, a busca de locais, as medições, os favoritos e a impressão, enquanto os controles sobre o mapa permitem ajustar o \textit{zoom}, consultar a localização do usuário e alternar o mapa-base sem interromper a exploração do território. Para orientar o uso desses recursos, a plataforma disponibiliza um tutorial interativo acessível pelo cabeçalho, que apresenta as ferramentas em etapas e destaca o componente correspondente, além da página ``Sobre'', que detalha a proposta do sistema e suas possibilidades de utilização. Esses recursos são acompanhados por ajustes responsivos que adaptam cabeçalhos, painéis e controles a telas menores, como mostra a Figura~\ref{fig:responsividade-mobile} com mapa, painel de camadas e gestão em~telas~móveis.
+O painel lateral reúne a seleção de camadas, as legendas, a busca de locais, as medições, os favoritos e a impressão, enquanto os controles sobre o mapa permitem ajustar o zoom, consultar a localização do usuário e alternar o mapa-base sem interromper a exploração do território. Para orientar o uso desses recursos, a plataforma disponibiliza um tutorial interativo acessível pelo cabeçalho, que apresenta as ferramentas em etapas e destaca o componente correspondente, além da página ``Sobre'', que detalha a proposta do sistema e suas possibilidades de utilização. Esses recursos são acompanhados por ajustes responsivos que adaptam cabeçalhos, painéis e controles a telas menores, como mostra a Figura~\ref{fig:responsividade-mobile} com mapa, painel de camadas e gestão em~telas~móveis.
 
 \begin{figure}[!htbp]
     \centering
@@ -54,7 +54,7 @@ A plataforma visualiza camadas provenientes de serviços WMS e arquivos GeoJSON,
 
 A Figura~\ref{fig:visualizacao-geoespacial} apresenta a camada Divisão de Distritos por meio de polígonos e rótulos, exibindo no painel do distrito Sede atributos como área, nome e identificador da geometria selecionada. De modo geral, a consulta às feições GeoJSON ocorre pela seleção de pontos, linhas ou polígonos no mapa, apresentando uma janela de informações (\textit{popup}) com título, rótulos descritivos claros e medidas de área e comprimento convertidas em unidades adequadas, sem alterar os valores originais armazenados~no~arquivo.
 
-A representação dos pontos utiliza símbolos temáticos definidos pelos atributos das feições, diferenciando instituições de ensino, serviços de saúde e outros equipamentos públicos. A exibição de ícones e rótulos varia conforme o nível de \textit{zoom}, reduzindo o excesso de elementos em escalas afastadas e favorecendo a legibilidade do mapa.
+A representação dos pontos utiliza símbolos temáticos definidos pelos atributos das feições, diferenciando instituições de ensino, serviços de saúde e outros equipamentos públicos. A exibição de ícones e rótulos varia conforme o nível de zoom, reduzindo o excesso de elementos em escalas afastadas e favorecendo a legibilidade do mapa.
 
 \begin{figure}[!htbp]
     \centering
@@ -72,7 +72,7 @@ Além da consulta às camadas, a plataforma oferece busca de localizações, med
 
 As ferramentas de medição permitem desenhar linhas e polígonos no mapa para obter, respectivamente, distâncias e medidas de superfície. Os resultados são reunidos em um painel no qual cada elemento pode ser consultado ou excluído individualmente. Além disso, o usuário escolhe unidades em metros ou quilômetros para distâncias e em metros quadrados ou quilômetros quadrados para áreas, além de ajustar cor, espessura e opacidade dos desenhos para diferenciá-los das demais informações~cartográficas.
 
-A Figura~\ref{fig:medicao-impressao} apresenta os recursos de medição e exportação em uso, exibindo uma área medida de 52.733,48~m² destacada sobre o mapa e listada no painel lateral, além da moldura de recorte para exportação em PDF, PNG ou JPEG. Para exportar a visualização, o usuário delimita a área desejada por meio de uma seleção ajustável e escolhe o formato de saída, podendo também alternar entre mapas-base de ruas, imagens de satélite ou visualização topográfica conforme a disponibilidade das fontes configuradas, somando-se aos controles de \textit{zoom}, localização e tela cheia sem alterar as~camadas~cadastradas.
+A Figura~\ref{fig:medicao-impressao} apresenta os recursos de medição e exportação em uso, exibindo uma área medida de 52.733,48~m² destacada sobre o mapa e listada no painel lateral, além da moldura de recorte para exportação em PDF, PNG ou JPEG. Para exportar a visualização, o usuário delimita a área desejada por meio de uma seleção ajustável e escolhe o formato de saída, podendo também alternar entre mapas-base de ruas, imagens de satélite ou visualização topográfica conforme a disponibilidade das fontes configuradas, somando-se aos controles de zoom, localização e tela cheia sem alterar as~camadas~cadastradas.
 
 \begin{figure}[!htbp]
     \centering
@@ -123,14 +123,13 @@ O editor também oferece opções para desenhar retângulos e círculos, além d
 \end{figure}
 
 \FloatBarrier
+
 \section{Implantação e Ambiente de Execução}
 \label{sec:implantacao-ambiente-execucao}
 
-Após a integração das funcionalidades, o ``Sobral em Mapas'' foi disponibilizado em nuvem com cliente e servidor separados. O \textit{front-end} em React foi publicado na Vercel\footnote{A versão publicada da plataforma está disponível para acesso em: \url{https://sobral-em-mapas.vercel.app/}.} a partir do processo de compilação do Vite, enquanto o \textit{back-end} em Laravel foi implantado no Railway para executar a API. Os componentes comunicam-se por endereços definidos em variáveis de ambiente e podem ser atualizados de~modo~independente.
+Como resultado do processo de implantação descrito na metodologia, o ``Sobral em Mapas'' foi disponibilizado em ambiente de nuvem\footnote{A versão publicada da plataforma está disponível para acesso em: \url{https://sobral-em-mapas.vercel.app/}.}, permitindo sua utilização durante as verificações funcionais e a avaliação exploratória de usabilidade com usuários. A publicação independente da interface e da API, juntamente com a execução local dos componentes em contêineres, possibilitou estabelecer ambientes distintos para o desenvolvimento e a utilização da plataforma. Essa organização permitiu que os participantes acessassem as funcionalidades cartográficas e administrativas diretamente pelo navegador, sem a necessidade de instalar programas especializados ou configurar previamente os componentes da aplicação.
 
-Para o desenvolvimento e a execução local, utilizou-se o Docker Compose para organizar o \textit{front-end}, o \textit{back-end}, o banco de dados MySQL e o phpMyAdmin em contêineres. Essa configuração permite iniciar os componentes de forma conjunta, preservando a separação de suas responsabilidades, além de padronizar o ambiente e facilitar as rotinas de desenvolvimento e verificação das funcionalidades da plataforma.
-
-A organização desses ambientes favorece a manutenção e a atualização independente dos componentes. Entretanto, o consumo de camadas WMS permanece condicionado à disponibilidade do GeoServer externo, enquanto os arquivos GeoJSON requerem armazenamento persistente na hospedagem, embora reduzam a dependência exclusiva dos serviços WMS. A Figura~\ref{fig:implantacao-ambientes} apresenta a publicação do \textit{front-end} na Vercel, a execução da API no Railway e a organização do ambiente local com Docker.
+A organização desses ambientes evidencia a aplicação da arquitetura desacoplada, favorecendo a manutenção dos componentes e a reprodução local dos serviços necessários ao funcionamento do sistema. A separação entre os ambientes também permite realizar modificações e verificações locais antes de disponibilizar novas versões da plataforma aos usuários. Entretanto, a disponibilização das camadas WMS permanece condicionada aos serviços geoespaciais externos, enquanto os arquivos GeoJSON requerem condições adequadas de armazenamento persistente na hospedagem. A Figura \ref{fig:implantacao-ambientes} apresenta os resultados da implantação do \textit{front-end} na Vercel, da execução da API no Railway e da organização do ambiente local conteinerizado com Docker.
 
 \begin{figure}[!htbp]
     \centering
@@ -149,6 +148,8 @@ A organização desses ambientes favorece a manutenção e a atualização indep
     \label{fig:implantacao-ambientes}
     \fonte{Elaborado pelo autor.}
 \end{figure}
+
+\FloatBarrier
 
 \FloatBarrier
 \section{Atendimento aos Requisitos}
@@ -261,7 +262,7 @@ De forma complementar, a Tabela~\ref{tab:atendimento-rnf} sintetiza o atendiment
             \midrule
 
             RNF08 &
-            Conteinerização do ambiente do \textit{back-end} definida em \texttt{Dockerfile} e Docker Compose. \\
+            Conteinerização dos ambientes do \textit{front-end} e do \textit{back-end}, com execução conjunta organizada pelo Docker Compose. \\
             \midrule
 
             RNF09 &
@@ -285,7 +286,7 @@ De modo geral, os principais requisitos previstos foram contemplados pela soluç
 \section{Avaliação com Usuários}
 \label{sec:avaliacao-usuarios}
 
-Para complementar as verificações técnicas, realizou-se uma avaliação exploratória de usabilidade com o guia de teste e o questionário eletrônico descritos na Seção~\ref{sec:avaliacao-usuarios-metodologia} e apresentados no Apêndice~\ref{ap:questionario-usabilidade}. A atividade contemplou dois contextos de utilização da plataforma, envolvendo a exploração das ferramentas cartográficas públicas e as operações de gerenciamento de camadas no ambiente administrativo. Os participantes seguiram um roteiro com tarefas representativas dessas funcionalidades e, ao final, responderam a um questionário sobre suas experiências. Ao todo, 14 voluntários participaram da avaliação, e todos concordaram com a utilização acadêmica de suas respostas.
+Para complementar as verificações técnicas, realizou-se uma avaliação exploratória de usabilidade com o guia de teste e o questionário eletrônico descritos na Seção 3.10.1, sendo o questionário apresentado na íntegra no Apêndice A. A atividade contemplou dois contextos de utilização da plataforma, envolvendo a exploração das ferramentas cartográficas públicas e as operações de gerenciamento de camadas no ambiente administrativo. Os participantes seguiram um roteiro com tarefas representativas dessas funcionalidades e, ao final, responderam a um questionário sobre suas experiências. Ao todo, 14 voluntários participaram da avaliação, e todos concordaram com a utilização acadêmica de suas respostas.
 
 Quanto à experiência prévia, 11 participantes (78,6\%) indicaram familiaridade apenas com mapas digitais comuns, como o Google Maps, 2 (14,3\%) relataram experiência com plataformas WebGIS e 1 (7,1\%) declarou conhecimento de ferramentas de geoprocessamento, como o QGIS. Essa distribuição indica a predominância de usuários habituados a aplicações cartográficas convencionais, permitindo reunir percepções de pessoas com diferentes níveis de conhecimento sobre sistemas geográficos. Em relação aos dispositivos utilizados, 12 participantes (85,7\%) realizaram o teste em computador ou \textit{notebook}, enquanto 2 (14,3\%) utilizaram o celular. Dessa forma, a avaliação reuniu experiências de navegação em computadores e dispositivos móveis, considerando diferentes condições de interação com a interface.
 

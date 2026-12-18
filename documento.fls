@@ -487,6 +487,13 @@ INPUT .\2-textuais\2-fundamentacao-teorica.tex
 INPUT .\2-textuais\2-fundamentacao-teorica.tex
 INPUT .\2-textuais\2-fundamentacao-teorica.tex
 INPUT 2-textuais\2-fundamentacao-teorica.tex
+INPUT .\figuras\sobreposicao-camadas.png
+INPUT .\figuras\sobreposicao-camadas.png
+INPUT .\figuras\sobreposicao-camadas.png
+INPUT .\figuras\sobreposicao-camadas.png
+INPUT .\figuras\sobreposicao-camadas.png
+INPUT .\figuras\sobreposicao-camadas.png
+INPUT .\figuras\sobreposicao-camadas.png
 INPUT .\figuras\dados-vetoriais-matriciais.pdf
 INPUT .\figuras\dados-vetoriais-matriciais.pdf
 INPUT .\figuras\dados-vetoriais-matriciais.pdf
@@ -526,25 +533,44 @@ INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmri7t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmri7t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmri7t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmb8t.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\jknappen\ec\ectt1000.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmri8t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\times\ptmb8t.vf
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmb8r.tfm
 INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\times\ptmri8t.vf
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmri8r.tfm
+INPUT .\figuras\arquitetura-desacoplada.pdf
+INPUT .\figuras\arquitetura-desacoplada.pdf
+INPUT .\figuras\arquitetura-desacoplada.pdf
+INPUT .\figuras\arquitetura-desacoplada.pdf
+INPUT .\figuras\arquitetura-desacoplada.pdf
+INPUT .\figuras\arquitetura-desacoplada.pdf
 INPUT .\2-textuais\3-metodologia.tex
 INPUT .\2-textuais\3-metodologia.tex
 INPUT .\2-textuais\3-metodologia.tex
 INPUT .\2-textuais\3-metodologia.tex
 INPUT 2-textuais\3-metodologia.tex
+INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmr8t.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmr8t.tfm
+INPUT .\figuras\etapas-metodologicas.pdf
+INPUT .\figuras\etapas-metodologicas.pdf
+INPUT .\figuras\etapas-metodologicas.pdf
+INPUT .\figuras\etapas-metodologicas.pdf
+INPUT .\figuras\etapas-metodologicas.pdf
+INPUT .\figuras\etapas-metodologicas.pdf
+INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\times\ptmr8t.vf
+INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmr8r.tfm
+INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\times\ptmr8t.vf
+INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmr8r.tfm
+INPUT .\figuras\arquitetura-geral.pdf
+INPUT .\figuras\arquitetura-geral.pdf
+INPUT .\figuras\arquitetura-geral.pdf
+INPUT .\figuras\arquitetura-geral.pdf
+INPUT .\figuras\arquitetura-geral.pdf
+INPUT .\figuras\arquitetura-geral.pdf
 INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\times\zptmcm7y.vf
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\cm\cmsy10.tfm
 INPUT C:\Users\walis\AppData\Local\MiKTeX\fonts\tfm\public\rsfs\rsfs10.tfm
-INPUT .\figuras\arquitetura-geral.pdf
-INPUT .\figuras\arquitetura-geral.pdf
-INPUT .\figuras\arquitetura-geral.pdf
-INPUT .\figuras\arquitetura-geral.pdf
-INPUT .\figuras\arquitetura-geral.pdf
-INPUT .\figuras\arquitetura-geral.pdf
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmr8t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\zptmcm7t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\zptmcm7t.tfm
@@ -563,19 +589,25 @@ INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmb7t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmri7t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmri7t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmb8t.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmri8t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\times\ptmb8t.vf
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmb8r.tfm
 INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\times\ptmr8t.vf
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmr8r.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmri8t.tfm
 INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\times\ptmri8t.vf
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmri8r.tfm
-INPUT .\figuras\fluxo-comunicacao.pdf
-INPUT .\figuras\fluxo-comunicacao.pdf
-INPUT .\figuras\fluxo-comunicacao.pdf
-INPUT .\figuras\fluxo-comunicacao.pdf
-INPUT .\figuras\fluxo-comunicacao.pdf
-INPUT .\figuras\fluxo-comunicacao.pdf
+INPUT .\figuras\uml-componentes.pdf
+INPUT .\figuras\uml-componentes.pdf
+INPUT .\figuras\uml-componentes.pdf
+INPUT .\figuras\uml-componentes.pdf
+INPUT .\figuras\uml-componentes.pdf
+INPUT .\figuras\uml-componentes.pdf
+INPUT .\figuras\uml-sequencia.pdf
+INPUT .\figuras\uml-sequencia.pdf
+INPUT .\figuras\uml-sequencia.pdf
+INPUT .\figuras\uml-sequencia.pdf
+INPUT .\figuras\uml-sequencia.pdf
+INPUT .\figuras\uml-sequencia.pdf
 INPUT .\figuras\modelo-entidade-relacionamento.pdf
 INPUT .\figuras\modelo-entidade-relacionamento.pdf
 INPUT .\figuras\modelo-entidade-relacionamento.pdf
@@ -583,8 +615,14 @@ INPUT .\figuras\modelo-entidade-relacionamento.pdf
 INPUT .\figuras\modelo-entidade-relacionamento.pdf
 INPUT .\figuras\modelo-entidade-relacionamento.pdf
 INPUT C:\Program Files\MiKTeX\fonts\tfm\jknappen\ec\ectt1095.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\jknappen\ec\ectt1000.tfm
+INPUT C:\Program Files\MiKTeX\tex\latex\listings\lstlang1.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\listings\lstlang1.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\listings\lstlang1.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\listings\lstlang2.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\listings\lstlang2.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\listings\lstlang2.sty
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmr8t.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\jknappen\ec\tctt1000.tfm
 INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\times\ptmr8t.vf
 INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmr8r.tfm
 INPUT .\2-textuais\4-resultados.tex
@@ -648,8 +686,6 @@ INPUT .\figuras\editor-geojson.png
 INPUT .\figuras\editor-geojson.png
 INPUT .\figuras\editor-geojson.png
 INPUT .\figuras\editor-geojson.png
-INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmr8t.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmr8t.tfm
 INPUT .\figuras\implantacao-vercel.png
 INPUT .\figuras\implantacao-vercel.png
 INPUT .\figuras\implantacao-vercel.png
@@ -671,10 +707,6 @@ INPUT .\figuras\implantacao-docker.png
 INPUT .\figuras\implantacao-docker.png
 INPUT .\figuras\implantacao-docker.png
 INPUT .\figuras\implantacao-docker.png
-INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\times\ptmr8t.vf
-INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmr8r.tfm
-INPUT C:\Program Files\MiKTeX\fonts\vf\adobe\times\ptmr8t.vf
-INPUT C:\Program Files\MiKTeX\fonts\tfm\adobe\times\ptmr8r.tfm
 INPUT .\figuras\avaliacao-conclusao-dificuldades.png
 INPUT .\figuras\avaliacao-conclusao-dificuldades.png
 INPUT .\figuras\avaliacao-conclusao-dificuldades.png
@@ -703,10 +735,12 @@ OUTPUT documento.lof
 OUTPUT documento.lot
 OUTPUT documento.toc
 INPUT documento.aux
-INPUT C:\Users\walis\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ectt1000.pk
-INPUT C:\Users\walis\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ectt1000.pk
+INPUT C:\Users\walis\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\tctt1000.pk
+INPUT C:\Users\walis\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\tctt1000.pk
 INPUT C:\Users\walis\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ectt1095.pk
 INPUT C:\Users\walis\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ectt1095.pk
+INPUT C:\Users\walis\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ectt1000.pk
+INPUT C:\Users\walis\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ectt1000.pk
 INPUT C:\Users\walis\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ectt1200.pk
 INPUT C:\Users\walis\AppData\Local\MiKTeX\fonts\pk\ljfour\jknappen\ec\dpi600\ectt1200.pk
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\amsfonts\cm\cmr10.pfb

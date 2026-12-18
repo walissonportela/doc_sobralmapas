@@ -1,74 +1,58 @@
 \chapter{Metodologia}
 \label{cap:metodologia}
 
-Este capítulo apresenta os procedimentos metodológicos e as principais decisões adotadas no desenvolvimento da plataforma ``Sobral em Mapas''. São abordados a caracterização da pesquisa, o levantamento dos requisitos, a arquitetura da solução, a modelagem dos dados e o desenvolvimento do \textit{back-end} e do \textit{front-end}. Também são descritos a integração com serviços geoespaciais e arquivos GeoJSON, a configuração dos ambientes de execução, os procedimentos de verificação e a avaliação exploratória com usuários. A solução foi estruturada em uma arquitetura desacoplada, separando as responsabilidades da interface, das regras de negócio, da persistência administrativa e da disponibilização das informações geográficas.
+Este capítulo apresenta os procedimentos metodológicos e as principais decisões adotadas no desenvolvimento da plataforma ``Sobral em Mapas''\footnote{O código-fonte da plataforma está disponível nos repositórios do GitHub, organizados em \textit{front-end} (\url{https://github.com/walissonportela/sobral-em-mapas-frontend}) e \textit{back-end} (\url{https://github.com/walissonportela/sobral-em-mapas-backend}).}. São abordados a caracterização da pesquisa, o levantamento dos requisitos, a arquitetura da solução, a modelagem dos dados e o desenvolvimento do \textit{back-end} e do \textit{front-end}. Também são descritos a integração com serviços geoespaciais e arquivos GeoJSON, a configuração dos ambientes de execução, os procedimentos de verificação e a avaliação exploratória de usabilidade com usuários.
 
 \section{Caracterização da Pesquisa}
 \label{sec:caracterizacao-pesquisa}
 
 Este trabalho caracteriza-se como uma pesquisa de natureza aplicada e predominantemente descritiva \cite{ProdanovFreitas2013}, direcionada ao desenvolvimento de uma solução computacional para organização, integração e disponibilização de informações geográficas relacionadas ao município de Sobral. A pesquisa também possui caráter tecnológico, pois envolve a construção e a integração dos componentes necessários ao funcionamento da plataforma WebGIS voltada à gestão territorial municipal.
 
-O desenvolvimento foi conduzido de forma incremental, iniciando pela identificação das necessidades da plataforma e pela definição dos requisitos e da arquitetura. Em seguida, foram implementados o \textit{back-end}, o \textit{front-end} e os recursos cartográficos, posteriormente integrados ao banco de dados e às fontes geoespaciais utilizadas. Durante esse processo, ciclos de implementação, verificação e refinamento permitiram ajustar funcionalidades, incorporar novos recursos e adaptar a solução às condições encontradas ao longo do projeto.
+O desenvolvimento foi conduzido de forma incremental, iniciando pela identificação das necessidades da plataforma e pela definição dos requisitos e da arquitetura. Em seguida, foram implementados o \textit{back-end}, o \textit{front-end} e os recursos cartográficos, integrados progressivamente ao banco de dados e às fontes geoespaciais utilizadas. Durante esse processo, ciclos de implementação, verificação e refinamento permitiram ajustar funcionalidades e incorporar novos recursos, conforme a abordagem metodológica sintetizada na Figura \ref{fig:etapas-metodologicas}.
 
-A abordagem metodológica adotada pode ser sintetizada nas seguintes etapas:
-
-\begin{alineascomponto}
-    \interlinepenalty=10000
-
-    \item levantamento e especificação dos requisitos da plataforma;
-
-    \item definição da arquitetura e modelagem dos dados no MySQL;
-
-    \item desenvolvimento da API, da autenticação e da gestão de dados;
-
-    \item desenvolvimento da interface \textit{web} e das ferramentas cartográficas;
-
-    \item integração com serviços WMS e suporte a arquivos GeoJSON;
-
-    \item conteinerização do \textit{back-end} e implantação da solução em nuvem;
-
-    \item verificação funcional e dos fluxos integrados da plataforma;
-
-    \item planejamento e condução da avaliação de usabilidade com usuários.
-\end{alineascomponto}
-
-As etapas não foram executadas de maneira estritamente linear, pois requisitos e componentes foram revisados conforme surgiram novas necessidades durante a implementação. Esse processo permitiu aprimorar as funcionalidades e realizar adaptações na integração dos dados geoespaciais, contribuindo para a construção da versão final apresentada neste trabalho.
-
-\section{Visão Geral do Sistema}
-\label{sec:visao-geral}
-
-A aplicação ``Sobral em Mapas'' constitui-se como uma plataforma WebGIS desenvolvida para o município de Sobral, destinada à organização, ao gerenciamento e à visualização interativa de informações geográficas de interesse público e administrativo. A solução foi estruturada em uma arquitetura desacoplada, distribuindo responsabilidades entre componentes que atuam de maneira integrada e permitem o consumo de diferentes fontes geoespaciais. De forma geral, a plataforma é composta por quatro componentes principais, descritos a seguir:
-
-\begin{alineascomponto}
-    \interlinepenalty=10000
-
-    \item \textbf{Cliente cartográfico (\textit{front-end}):} desenvolvido em React como uma \textit{Single Page Application} (SPA), reúne a interface cartográfica construída com Leaflet e React-Leaflet, as ferramentas de interação com o mapa e os recursos de criação e edição de feições geográficas disponíveis no ambiente administrativo;
-
-    \item \textbf{Servidor de aplicação (\textit{back-end}):} implementado em PHP com Laravel, disponibiliza uma API responsável pelas regras de negócio, autenticação, autorização, gerenciamento administrativo, armazenamento de arquivos GeoJSON e intermediação das requisições encaminhadas aos serviços WMS externos;
-
-    \item \textbf{Serviço de dados geoespaciais:} representado pelo GeoServer, permite publicar e disponibilizar camadas geográficas por meio de serviços interoperáveis, especialmente o \textit{Web Map Service} (WMS), constituindo uma fonte externa especializada na entrega de informações cartográficas;
-
-    \item \textbf{Camada de persistência:} reúne o banco MySQL, responsável pelos registros de usuários, perfis, categorias, subcategorias e metadados das camadas, e os arquivos GeoJSON gerenciados pelo Laravel, que armazenam as geometrias vetoriais e os respectivos atributos das feições.
-\end{alineascomponto}
-
-Essa organização mantém separadas as responsabilidades da interface, do processamento das regras de negócio e do armazenamento das informações. Ao oferecer suporte tanto a serviços WMS quanto a arquivos GeoJSON, a plataforma permite disponibilizar camadas geográficas por diferentes mecanismos, reduzindo sua dependência exclusiva de serviços externos e favorecendo a manutenção e a evolução das funcionalidades.
-
-A Figura \ref{fig:arquitetura-geral} apresenta a visão geral dos componentes da plataforma e suas principais relações de comunicação entre as camadas do sistema.
-
-\begin{figure}[!htbp]
+\begin{figure}[!htb]
     \centering
-    \caption{\label{fig:arquitetura-geral} Visão geral dos componentes da plataforma Sobral em Mapas}
-    \includegraphics[width=0.96\textwidth]{figuras/arquitetura-geral.pdf}
+    \caption{Etapas metodológicas do desenvolvimento da plataforma Sobral em Mapas}
+    \includegraphics[width=0.96\textwidth]{figuras/etapas-metodologicas.pdf}
+    \label{fig:etapas-metodologicas}
     \fonte{Elaborado pelo autor.}
 \end{figure}
 
 \FloatBarrier
+
+As etapas apresentadas abrangem desde o levantamento dos requisitos e a definição da arquitetura até a verificação das funcionalidades e a avaliação exploratória de usabilidade com usuários, contemplando também a integração dos componentes, a conteinerização da aplicação e sua implantação em ambiente de nuvem. Essas etapas não foram executadas de maneira estritamente linear, pois requisitos e componentes foram revisados conforme surgiram novas necessidades durante a implementação. Esse processo permitiu aprimorar as funcionalidades e realizar adaptações na integração dos dados geoespaciais, contribuindo para a construção da versão final apresentada neste trabalho.
+
+\section{Visão Geral do Sistema}
+\label{sec:visao-geral}
+
+A aplicação ``Sobral em Mapas'' constitui-se como uma plataforma WebGIS desenvolvida para o município de Sobral, destinada à organização, ao gerenciamento e à visualização interativa de informações geográficas de interesse público e administrativo. A solução foi estruturada em uma arquitetura desacoplada, cuja organização geral e relações entre os componentes são apresentadas na Figura \ref{fig:arquitetura-geral}.
+
+\begin{figure}[!htbp]
+    \centering
+    \caption{Visão geral dos componentes da plataforma Sobral em Mapas}
+    \includegraphics[width=0.96\textwidth]{figuras/arquitetura-geral.pdf}
+    \label{fig:arquitetura-geral}
+    \fonte{Elaborado pelo autor.}
+\end{figure}
+
+\FloatBarrier
+
+A plataforma reúne uma interface cartográfica de acesso público e um ambiente administrativo destinado aos usuários autorizados, permitindo tanto a consulta das informações territoriais quanto o gerenciamento dos conteúdos disponibilizados no mapa. Para atender a essas funcionalidades, a arquitetura foi organizada em quatro componentes principais, abrangendo o cliente cartográfico, o servidor de aplicação, o serviço de dados geoespaciais e a camada de persistência das informações mantidas pela plataforma.
+
+O cliente cartográfico, desenvolvido com React, Leaflet e React-Leaflet, concentra as funcionalidades de apresentação e interação com o mapa, enquanto o servidor de aplicação, implementado em Laravel, realiza o processamento das requisições, o controle de acesso e o gerenciamento dos recursos administrativos e geográficos. A comunicação entre esses componentes permite integrar as operações de gerenciamento dos dados às funcionalidades de consulta e visualização disponíveis na interface cartográfica.
+
+A camada de persistência reúne o banco de dados MySQL, responsável pelos registros administrativos, e os arquivos GeoJSON gerenciados pela própria aplicação, enquanto o GeoServer constitui uma fonte externa de informações geoespaciais disponibilizadas por serviços WMS. Essa organização permite utilizar diferentes mecanismos de fornecimento de dados geográficos, reduzindo a dependência exclusiva de serviços externos e favorecendo a manutenção e a evolução das funcionalidades.
+
+A partir dessa organização, as seções seguintes apresentam as decisões e os procedimentos adotados durante o desenvolvimento da plataforma, contemplando a especificação dos requisitos, a definição da arquitetura, a modelagem dos dados e a implementação dos componentes. Também são abordados os mecanismos de integração entre as tecnologias utilizadas, considerando as responsabilidades de cada componente e sua contribuição para o funcionamento conjunto da solução desenvolvida.
+
 \section{Levantamento e Especificação de Requisitos}
 \label{sec:requisitos}
 
-A definição dos requisitos da plataforma partiu dos objetivos estabelecidos para o ``Sobral em Mapas'', considerando as funcionalidades de consulta e visualização das informações geográficas, as ferramentas de interação cartográfica e as operações de gerenciamento administrativo. Os requisitos foram consolidados ao longo do desenvolvimento e refinados conforme os componentes eram implementados, permitindo incorporar novos recursos e adaptar a solução às necessidades identificadas durante a construção do sistema.
+O levantamento dos requisitos da plataforma teve como ponto de partida as demandas inicialmente apresentadas pela Prefeitura de Sobral no contexto da proposta do projeto ``Sobral em Mapas''. Essas demandas foram complementadas pela análise de plataformas \gls{WebGIS} existentes, entre as quais se destaca o ``Fortaleza em Mapas'' \cite{IpplanFortalezaMapas}, que serviu como referência para a identificação de funcionalidades voltadas à organização, à consulta e à visualização de informações geográficas destinadas às atividades de planejamento urbano e gestão territorial do município.
 
-Para fins de organização, os requisitos foram classificados em funcionais e não funcionais. Os requisitos funcionais descrevem os serviços oferecidos pela plataforma, enquanto os não funcionais estabelecem restrições relacionadas à arquitetura, à segurança, à interoperabilidade, à manutenção, à responsividade e à execução.
+Com base nessas referências, os requisitos foram especificados e consolidados pelo autor, considerando tanto as funcionalidades de interação cartográfica e gerenciamento administrativo quanto as necessidades técnicas da solução. Ao longo do desenvolvimento, esses requisitos foram revisados e refinados conforme os componentes eram implementados, permitindo incorporar novos recursos e adaptar as funcionalidades da plataforma às necessidades identificadas durante as diferentes etapas de desenvolvimento e integração do sistema.
+
+Para fins de organização, os requisitos foram classificados em funcionais e não funcionais, de modo a distinguir as operações oferecidas pela plataforma das características e restrições associadas ao seu funcionamento. Os requisitos funcionais descrevem os serviços disponibilizados aos usuários, enquanto os não funcionais estabelecem condições relacionadas à arquitetura, à segurança, à interoperabilidade, à manutenção, à responsividade e à configuração dos ambientes utilizados para execução e implantação da aplicação.
 
 \subsection{Perfis de Interação com o Sistema}
 \label{sec:perfis-usuario}
@@ -151,7 +135,7 @@ Os requisitos funcionais descrevem as principais operações disponibilizadas pe
     }
 \end{table}
 
-Os requisitos RF01 a RF06 abrangem as funcionalidades públicas de visualização e interação cartográfica, enquanto o RF07 contempla o cadastro, a autenticação e o controle de acesso. Os requisitos RF08 a RF10 estão relacionados às operações administrativas, incluindo o gerenciamento de categorias, camadas e suas fontes de dados. Essa organização permite relacionar os recursos da interface pública às informações mantidas pela aplicação.
+Os requisitos RF01 a RF06 abrangem principalmente as funcionalidades públicas de visualização e interação cartográfica, sendo que o RF04 também contempla a criação e o gerenciamento de feições geográficas no ambiente administrativo. O RF07 estabelece as operações de cadastro, autenticação e controle de acesso, enquanto os requisitos RF08 a RF10 estão relacionados ao gerenciamento de usuários, categorias, subcategorias, camadas e suas respectivas fontes de dados geoespaciais.
 
 \FloatBarrier
 \subsection{Requisitos Não Funcionais}
@@ -164,6 +148,7 @@ Além das funcionalidades disponibilizadas, foram definidos requisitos não func
     \Caption{\label{tab:requisitos-nao-funcionais} Requisitos não funcionais da plataforma Sobral em Mapas}
     \IBGEtab{}{
         \small
+        \renewcommand{\arraystretch}{0.95}
         \begin{tabular}{
             >{\raggedright\arraybackslash}p{1.5cm}
             >{\raggedright\arraybackslash}p{12.9cm}
@@ -173,23 +158,23 @@ Além das funcionalidades disponibilizadas, foram definidos requisitos não func
             \midrule \midrule
 
             RNF01 &
-            A interface deve apresentar comportamento responsivo, adaptando seus principais componentes a computadores, tablets e dispositivos móveis. \\
+            A interface deve ser responsiva, adaptando seus componentes a computadores, tablets e dispositivos móveis. \\
             \midrule
 
             RNF02 &
-            A arquitetura deve manter separadas as responsabilidades do cliente \textit{web}, do servidor de aplicação, da persistência administrativa e das fontes de dados geoespaciais. \\
+            A arquitetura deve separar as responsabilidades do cliente \textit{web}, do servidor de aplicação, da persistência administrativa e das fontes geoespaciais. \\
             \midrule
 
             RNF03 &
-            A plataforma deve oferecer suporte a padrões e formatos interoperáveis, incluindo serviços WMS e arquivos GeoJSON para disponibilização de informações geográficas. \\
+            A plataforma deve oferecer suporte a padrões e formatos interoperáveis, como serviços WMS e arquivos GeoJSON, para disponibilização de dados geográficos. \\
             \midrule
 
             RNF04 &
-            As funcionalidades administrativas devem ser protegidas por mecanismos de autenticação e autorização implementados no lado servidor. \\
+            As funcionalidades administrativas devem ser protegidas por mecanismos de autenticação e autorização implementados no servidor. \\
             \midrule
 
             RNF05 &
-            Os dados e arquivos recebidos pela API devem ser validados antes das operações de persistência, considerando os requisitos de cada recurso. \\
+            A API deve validar os dados e arquivos recebidos antes da persistência, considerando os requisitos de cada recurso. \\
             \midrule
 
             RNF06 &
@@ -197,19 +182,19 @@ Além das funcionalidades disponibilizadas, foram definidos requisitos não func
             \midrule
 
             RNF07 &
-            A comunicação entre \textit{front-end} e \textit{back-end} deve utilizar HTTP/HTTPS, com respostas adequadas aos recursos solicitados, incluindo JSON, GeoJSON e imagens cartográficas. \\
+            A comunicação entre \textit{front-end} e \textit{back-end} deve utilizar HTTP/HTTPS, retornando JSON, GeoJSON ou imagens cartográficas conforme a requisição. \\
             \midrule
 
             RNF08 &
-            O ambiente de execução do \textit{back-end} deve possuir configuração reproduzível por meio de conteinerização com Docker. \\
+            Os ambientes locais do \textit{front-end} e do \textit{back-end} devem possuir configuração reproduzível por meio de conteinerização com Docker. \\
             \midrule
 
             RNF09 &
-            As funcionalidades públicas devem ser acessíveis diretamente pelo navegador, sem exigir a instalação de programas especializados de geoprocessamento. \\
+            As funcionalidades públicas devem ser acessíveis pelo navegador, sem exigir a instalação de programas especializados de geoprocessamento. \\
             \midrule
 
             RNF10 &
-            As configurações dos ambientes de desenvolvimento e produção devem ser gerenciadas por variáveis de ambiente, evitando alterações diretas no código-fonte durante a implantação. \\
+            Os ambientes de desenvolvimento e produção devem ser configurados por variáveis de ambiente, sem alterações diretas no código-fonte durante a implantação. \\
 
             \bottomrule
         \end{tabular}
@@ -218,35 +203,52 @@ Além das funcionalidades disponibilizadas, foram definidos requisitos não func
     }
 \end{table}
 
-Os requisitos não funcionais orientaram a organização dos componentes e as tecnologias adotadas no desenvolvimento. A separação de responsabilidades relaciona-se ao RNF02, enquanto o suporte a serviços WMS e arquivos GeoJSON contempla a interoperabilidade prevista no RNF03. Os mecanismos de autenticação, autorização e validação associam-se aos requisitos RNF04 e RNF05, abrangendo o tratamento dos arquivos geográficos recebidos. A componentização da interface, a conteinerização do \textit{back-end} e a configuração dos ambientes correspondem aos requisitos RNF06, RNF08 e RNF10. O atendimento aos requisitos é discutido no capítulo de Resultados e Discussão, considerando as verificações e as limitações identificadas.
+\FloatBarrier
+
+Os requisitos não funcionais orientaram a organização dos componentes e as tecnologias adotadas no desenvolvimento. A separação de responsabilidades relaciona-se ao RNF02, enquanto o suporte a serviços WMS e arquivos GeoJSON contempla a interoperabilidade prevista no RNF03. Os mecanismos de autenticação, autorização e validação associam-se aos requisitos RNF04 e RNF05, abrangendo o tratamento dos arquivos geográficos recebidos. A componentização da interface, a conteinerização dos componentes da aplicação e a configuração dos ambientes correspondem aos requisitos RNF06, RNF08 e RNF10. O atendimento aos requisitos é discutido no capítulo de Resultados e Discussão, considerando as verificações e as limitações identificadas.
 
 \FloatBarrier
 \section{Arquitetura da Solução}
 \label{sec:arquitetura-solucao}
 
-A arquitetura do ``Sobral em Mapas'' foi organizada de maneira desacoplada, estabelecendo interfaces de comunicação entre o cliente React, a API Laravel, o banco de dados MySQL e as fontes de dados geoespaciais. Essa abordagem permite distribuir as responsabilidades entre os componentes, favorecendo a manutenção e a evolução contínua da plataforma, desde que os contratos de comunicação sejam preservados.
-
-A comunicação entre o \textit{front-end} e o \textit{back-end} ocorre por meio de requisições HTTP/HTTPS, utilizando principalmente o formato JSON nas operações administrativas. O Laravel centraliza o processamento dessas operações e o acesso ao MySQL, além de intermediar as requisições WMS ao GeoServer e gerenciar os arquivos GeoJSON armazenados pela aplicação. Dessa forma, os dados geográficos podem ser disponibilizados por serviços externos ou arquivos próprios, mantendo a integração entre os componentes e a separação de suas responsabilidades.
-
-\subsection{Fluxo de Comunicação entre os Componentes}
-\label{sec:fluxo-comunicacao}
-
-No carregamento da aplicação, o cliente solicita à API as informações necessárias à composição da interface, incluindo categorias, subcategorias e camadas geográficas. O Laravel consulta o MySQL e retorna esses registros ao \textit{front-end}, permitindo organizar dinamicamente os elementos apresentados ao usuário e identificar as fontes associadas às camadas. Quando uma camada WMS é ativada, seus metadados identificam o recurso geoespacial correspondente. O cliente solicita o recurso ao \textit{endpoint} de \textit{proxy} do Laravel, que encaminha a requisição ao GeoServer e devolve ao navegador a representação cartográfica utilizada pelo Leaflet, sem transferir diretamente as geometrias vetoriais ao cliente.
-
-Para as camadas GeoJSON armazenadas no \textit{back-end}, a comunicação ocorre por meio da API Laravel, responsável por disponibilizar os arquivos geográficos à interface. O \textit{front-end} recebe as geometrias e seus atributos, utilizando o Leaflet para representá-los no mapa. As feições criadas pelas ferramentas de desenho também podem ser convertidas em GeoJSON e encaminhadas ao \textit{back-end} para armazenamento, permitindo sua posterior publicação e reutilização como camadas geográficas na plataforma.
-
-Nas operações administrativas, a comunicação entre cliente, API e banco de dados envolve mecanismos de autenticação, autorização e validação. Somente após essas verificações o servidor executa as alterações solicitadas e retorna o resultado ao cliente, mantendo no \textit{back-end} o controle integral das operações administrativas protegidas.
-
-A Figura \ref{fig:fluxo-comunicacao} apresenta os principais fluxos de comunicação utilizados na disponibilização das camadas WMS e GeoJSON entre os componentes da plataforma.
-
+A arquitetura do ``Sobral em Mapas'' foi organizada de maneira desacoplada, estabelecendo interfaces de comunicação entre o cliente React, a API Laravel, o banco de dados MySQL e as fontes de dados geoespaciais. Essa abordagem permite distribuir as responsabilidades entre os componentes, favorecendo a manutenção e a evolução contínua da plataforma, desde que os contratos de comunicação sejam preservados. A Figura \ref{fig:uml-componentes} apresenta um diagrama de componentes elaborado com a \gls{UML}, evidenciando as principais dependências e relações de comunicação entre os componentes da arquitetura adotada.
 \begin{figure}[!htbp]
     \centering
-    \caption{\label{fig:fluxo-comunicacao} Fluxo de comunicação para disponibilização de camadas WMS e GeoJSON}
-    \includegraphics[width=0.66\textwidth]{figuras/fluxo-comunicacao.pdf}
+    \caption{Diagrama de componentes da arquitetura do Sobral em Mapas}
+    \includegraphics[width=1.0\textwidth]{figuras/uml-componentes.pdf}
+    \label{fig:uml-componentes}
     \fonte{Elaborado pelo autor.}
 \end{figure}
 
 \FloatBarrier
+
+A comunicação entre o \textit{front-end} e o \textit{back-end} ocorre por meio de requisições HTTP/HTTPS, utilizando principalmente o formato JSON nas operações administrativas. O Laravel centraliza o processamento dessas operações e o acesso ao MySQL, além de intermediar as requisições WMS ao GeoServer e gerenciar os arquivos GeoJSON armazenados pela aplicação. Conforme representado no diagrama, as dependências entre os componentes permitem integrar diferentes fontes de dados geográficos, preservando a separação das responsabilidades de processamento, armazenamento e visualização das informações.
+
+\subsection{Fluxo de Comunicação entre os Componentes}
+\label{sec:fluxo-comunicacao}
+
+No carregamento da aplicação, o cliente solicita à API as informações necessárias à composição da interface, incluindo categorias, subcategorias e camadas geográficas. O Laravel consulta o MySQL e retorna esses registros ao \textit{front-end}, permitindo organizar dinamicamente os elementos apresentados ao usuário e identificar as fontes associadas às camadas. A Figura \ref{fig:fluxo-comunicacao} apresenta o diagrama de sequência desse processo, evidenciando as requisições e as respectivas respostas entre os componentes envolvidos na disponibilização das camadas WMS e GeoJSON.
+
+\begin{figure}[!htbp]
+    \centering
+    \caption{Diagrama de sequência para disponibilização de camadas WMS e GeoJSON}
+    \includegraphics[width=1.0\textwidth]{figuras/uml-sequencia.pdf}
+    \label{fig:fluxo-comunicacao}
+    \fonte{Elaborado pelo autor.}
+\end{figure}
+
+\FloatBarrier
+
+Quando uma camada WMS é ativada, seus metadados identificam o recurso geoespacial correspondente, permitindo ao cliente solicitá-lo por meio do \textit{endpoint} de \textit{proxy} do Laravel. O servidor encaminha a requisição ao GeoServer e recebe a representação cartográfica, posteriormente disponibilizada ao navegador para visualização com Leaflet, sem transferir diretamente as geometrias vetoriais ao cliente.
+
+Para as camadas GeoJSON armazenadas no \textit{back-end}, a comunicação ocorre por meio da API Laravel, responsável pela leitura e pela disponibilização dos arquivos geográficos à interface. Nesse caso, o \textit{front-end} recebe as geometrias e seus respectivos atributos, utilizando o Leaflet para representar as feições no mapa e possibilitar a consulta interativa das informações associadas aos elementos geográficos.
+
+\FloatBarrier
+
+Além dos fluxos de consulta apresentados no diagrama, a plataforma permite o envio de informações geográficas produzidas no ambiente administrativo. As feições criadas pelas ferramentas de desenho podem ser convertidas em GeoJSON e encaminhadas ao \textit{back-end} para armazenamento, permitindo sua posterior publicação e reutilização como camadas geográficas. Nesse processo, a API recebe os dados enviados pelo cliente, realiza as verificações necessárias e retorna o resultado da operação à interface.
+
+Nas operações administrativas, a comunicação entre cliente, API e banco de dados envolve mecanismos de autenticação, autorização e validação. Somente após essas verificações o servidor executa as alterações solicitadas e retorna o resultado ao cliente, permitindo que a interface apresente as informações atualizadas ou mensagens referentes à operação realizada. Dessa forma, o controle das operações administrativas protegidas permanece sob responsabilidade do servidor de aplicação.
+
 \section{Modelagem dos Dados}
 \label{sec:modelagem-dados}
 
@@ -355,9 +357,9 @@ Inicialmente, criaram-se as tabelas de categorias, subcategorias e camadas. Ao l
 
 A organização do servidor utiliza os recursos do Laravel para definir rotas, controladores, modelos e \textit{middlewares}. As rotas são declaradas principalmente no arquivo \texttt{routes/api.php}, que associa cada \textit{endpoint} à operação correspondente e estabelece, quando necessário, mecanismos de autenticação e verificação de perfil. Algumas operações, como o acesso e o cadastro de usuários, também utilizam limitação de requisições para reduzir tentativas repetidas.
 
-Embora o Laravel ofereça uma estrutura baseada no padrão Model-View-Controller (MVC), no ``Sobral em Mapas'' o \textit{framework} atua primordialmente como servidor de API, pois a interface visual é desenvolvida separadamente em React. Internamente, o código do \textit{back-end} foi organizado em camadas de responsabilidade: o domínio concentra as entidades e interfaces de repositório; a camada de aplicação reúne os serviços com as regras de negócio; e a infraestrutura abriga os modelos Eloquent, as implementações de repositório e os adaptadores para integração com serviços externos, como o cliente do GeoServer.
+Embora o Laravel ofereça uma estrutura baseada no padrão \textit{Model-View-Controller} (MVC), no ``Sobral em Mapas'' o \textit{framework} atua primordialmente como servidor de API, pois a interface visual é desenvolvida separadamente em React. Internamente, o código do \textit{back-end} foi organizado em camadas de responsabilidade, nas quais o domínio concentra as entidades e interfaces de repositório, enquanto a camada de aplicação reúne os serviços com as regras de negócio. A infraestrutura abriga os modelos Eloquent, as implementações de repositório e os adaptadores utilizados na integração com serviços externos, como o cliente do GeoServer.
 
-Essa organização evita concentrar todo o processamento nos controladores e favorece a manutenção evolutiva do servidor. De modo geral, cada requisição é associada a uma rota, passa pelas verificações dos \textit{middlewares} e é encaminhada ao controlador responsável, que aciona os serviços correspondentes e devolve ao cliente uma resposta HTTP, geralmente em formato JSON, acompanhada do código de estado adequado.
+Essa organização evita concentrar todo o processamento nos controladores e favorece a manutenção evolutiva do servidor. De modo geral, cada requisição é associada a uma rota, passa pelas verificações dos \textit{middlewares} e é encaminhada ao controlador responsável, que pode acionar os serviços correspondentes ou consultar diretamente os modelos, conforme a operação. O resultado é devolvido ao cliente por meio de uma resposta HTTP, geralmente em formato JSON e acompanhada do código de estado correspondente à operação executada.
 
 \subsection{Modelos e Persistência com Eloquent}
 \label{sec:eloquent-persistencia}
@@ -371,9 +373,29 @@ Um exemplo desse funcionamento ocorre no carregamento da interface cartográfica
 \subsection{Gerenciamento de Camadas e Arquivos GeoJSON}
 \label{sec:gerenciamento-geojson}
 
-O gerenciamento das camadas geográficas foi ampliado para permitir diferentes formas de disponibilização. Além das referências aos serviços WMS, a plataforma passou a oferecer suporte ao envio e armazenamento de arquivos GeoJSON, bem como às feições criadas no editor cartográfico do ambiente administrativo. O cadastro utiliza o atributo \texttt{source\_format} para diferenciar os formatos WMS e GeoJSON. Nesse segundo formato, tanto os arquivos enviados quanto os desenhos convertidos em GeoJSON são associados às camadas por meio da referência armazenada em \texttt{geojson\_path}.
+O gerenciamento das camadas geográficas foi ampliado para permitir diferentes formas de disponibilização. Além das referências aos serviços WMS, a plataforma passou a oferecer suporte ao envio e armazenamento de arquivos GeoJSON, bem como às feições criadas no editor cartográfico do ambiente administrativo. Para incorporar esses arquivos à aplicação, o servidor realiza verificações sobre o conteúdo recebido, conforme exemplificado pelo trecho do controlador \texttt{GeojsonFileController} apresentado no Código \ref{cod:validacao-geojson}.
 
-O processamento dos arquivos GeoJSON é realizado pelo Laravel, que recebe os dados encaminhados pela interface, executa as validações necessárias e realiza seu armazenamento no sistema de arquivos do servidor. Os registros administrativos permanecem no MySQL, mantendo os metadados utilizados para identificar e organizar as camadas. Quando um recurso GeoJSON é solicitado, o \textit{back-end} realiza sua leitura e disponibiliza o conteúdo ao \textit{front-end}, permitindo que o Leaflet represente as geometrias e os atributos associados no mapa.
+\noindent\begin{minipage}{\linewidth}
+\begin{lstlisting}[style=trechosTCC,caption={Verificação da estrutura de um arquivo GeoJSON},label={cod:validacao-geojson}]
+if (
+    !is_array($geojson) ||
+    ($geojson['type'] ?? null) !== 'FeatureCollection' ||
+    !isset($geojson['features']) ||
+    !is_array($geojson['features']) ||
+    !array_is_list($geojson['features'])
+) {
+    throw ValidationException::withMessages([
+        'file' => 'O arquivo precisa ser um GeoJSON do tipo FeatureCollection.',
+    ]);
+}
+\end{lstlisting}
+\noindent{\footnotesize Fonte: Elaborado pelo autor.\par}
+\end{minipage}
+\par\vspace{\baselineskip}
+
+O processamento dos arquivos GeoJSON é realizado pelo Laravel, que verifica a extensão, o tamanho e a estrutura do conteúdo antes de realizar seu armazenamento. O trecho apresentado demonstra a identificação do objeto como \texttt{FeatureCollection} e a verificação da existência de uma lista de feições após a decodificação do conteúdo JSON. Além dessas verificações, o controlador analisa a identificação das feições e os tipos de geometria informados nos arquivos encaminhados pela interface administrativa.
+
+O cadastro das camadas utiliza o atributo \texttt{source\_format} para diferenciar os formatos WMS e GeoJSON, sendo os arquivos enviados e os desenhos convertidos em GeoJSON associados às camadas por meio da referência armazenada em \texttt{geojson\_path}. Os registros administrativos permanecem no MySQL, mantendo os metadados necessários à identificação e à organização das camadas. Quando um recurso GeoJSON publicado é solicitado, o \textit{back-end} realiza sua leitura e disponibiliza o conteúdo ao \textit{front-end}, permitindo a representação das geometrias e a consulta dos atributos associados às feições geográficas.
 
 Essa implementação mantém separados o armazenamento dos arquivos geográficos e a persistência dos dados administrativos, sem exigir que as geometrias sejam inseridas diretamente nas tabelas do MySQL. Além disso, possibilita a utilização de camadas independentes da disponibilidade do GeoServer, preservando o suporte aos serviços WMS e ampliando as alternativas de integração geoespacial da plataforma.
 
@@ -384,14 +406,40 @@ A autenticação dos usuários foi implementada utilizando os recursos do Larave
 
 O controle de acesso complementa esse processo ao considerar o perfil associado ao usuário e a situação de aprovação do cadastro. A plataforma diferencia os usuários conforme níveis de permissão, restringindo o acesso às funcionalidades administrativas de acordo com as responsabilidades atribuídas a cada perfil. Os usuários cadastrados pela interface pública permanecem inicialmente pendentes de aprovação, evitando que o cadastro resulte na concessão automática de privilégios administrativos sem validação prévia.
 
-As rotas protegidas utilizam \textit{middlewares} para verificar a presença de autenticação válida e, quando necessário, o perfil autorizado para determinada operação. Dessa maneira, as verificações de acesso são executadas antes que a requisição alcance a funcionalidade responsável pelo processamento. A API também disponibiliza operações destinadas à identificação do usuário autenticado e à revogação do \textit{token} ao encerrar a sessão.
+As rotas protegidas utilizam \textit{middlewares} para verificar a presença de autenticação válida e, quando necessário, o perfil autorizado para determinada operação. No \textit{middleware} \texttt{CheckRole}, após a identificação do usuário autenticado, são verificadas a situação de aprovação da conta e a compatibilidade do perfil com as permissões exigidas pela rota, conforme demonstrado no trecho apresentado no Código \ref{cod:controle-perfil}.
+
+\noindent\begin{minipage}{\linewidth}
+\begin{lstlisting}[style=trechosTCC,caption={Verificação da aprovação e do perfil de acesso},label={cod:controle-perfil}]
+if (!$user->approved) {
+    return response()->json([
+        'success' => false,
+        'message' => 'Sua conta não está aprovada para acessar esta área.',
+    ], 403);
+}
+
+$user->loadMissing('profile');
+
+if (!in_array($user->profile?->nome, $roles, true)) {
+    return response()->json([
+        'success' => false,
+        'message' => 'Você não possui permissão para acessar esta área.',
+    ], 403);
+}
+
+return $next($request);
+\end{lstlisting}
+\noindent{\footnotesize Fonte: Elaborado pelo autor.\par}
+\end{minipage}
+\par\vspace{\baselineskip}
+
+Quando a conta não está aprovada ou o perfil não possui a permissão exigida pela rota, o servidor interrompe o processamento e retorna o código HTTP 403. Caso as verificações sejam atendidas, a requisição prossegue para a operação solicitada. A API também disponibiliza recursos destinados à identificação do usuário autenticado e à revogação do \textit{token} de acesso ao encerrar a sessão.
 
 \subsection{Validação e Tratamento das Requisições}
 \label{sec:validacao-requisicoes}
 
 Os dados recebidos pela API são submetidos às regras de validação do Laravel antes da execução das operações de persistência. Essas verificações abrangem o preenchimento de campos obrigatórios, a validade dos endereços de e-mail, os requisitos de senha, a unicidade de valores e a existência dos registros referenciados. No gerenciamento de camadas GeoJSON, também são validados os arquivos recebidos e os metadados necessários ao cadastro. Quando alguma condição não é atendida, a operação é interrompida e o servidor devolve uma resposta detalhando os erros encontrados, mantendo a validação independente da interface.
 
-As respostas utilizam códigos HTTP para diferenciar sucesso de erros ligados a dados inválidos, credenciais incorretas, ausência de autenticação, falta de autorização ou inexistência do recurso solicitado. Nas funcionalidades administrativas, essas verificações atuam em conjunto com os mecanismos de autenticação e autorização, garantindo que alterações nos registros sejam realizadas apenas por usuários autorizados. Esses códigos também permitem que a interface apresente mensagens apropriadas ao usuário, mantendo no servidor a responsabilidade pelas verificações de segurança e consistência. Além disso, os \textit{endpoints} de \textit{login} e cadastro utilizam limitação de requisições para controlar tentativas repetidas de acesso.
+As respostas utilizam códigos HTTP para diferenciar sucesso de erros ligados a dados inválidos, credenciais incorretas, ausência de autenticação, falta de autorização ou inexistência do recurso solicitado. Nas funcionalidades administrativas, essas verificações atuam em conjunto com os mecanismos de autenticação e autorização, garantindo que alterações nos registros sejam realizadas apenas por usuários autorizados. Esses códigos também permitem que a interface apresente mensagens apropriadas ao usuário, mantendo no servidor a responsabilidade pelas verificações de segurança e consistência.
 
 Além das verificações realizadas durante o processamento, a organização das rotas estabelece diferentes condições de acesso conforme a finalidade de cada operação. A API disponibiliza publicamente os dados necessários à navegação cartográfica e à consulta dos arquivos GeoJSON associados às camadas publicadas, enquanto as operações de cadastro, edição e exclusão de registros administrativos exigem autenticação e permissões específicas. No gerenciamento dos arquivos geográficos, existe ainda uma rota protegida para pré-visualização de conteúdos não publicados, diferenciando sua consulta administrativa da oferta pública. As operações de usuários seguem restrições adicionais conforme o perfil, distinguindo administradores e superadministradores e preservando o controle sobre os dados administrados.
 
@@ -491,7 +539,6 @@ Os recursos cartográficos publicados podem ser consultados sem autenticação, 
 \end{table}
 
 
-\FloatBarrier
 \section{Desenvolvimento do Front-end}
 \label{sec:desenvolvimento-frontend}
 
@@ -529,14 +576,32 @@ O mesmo princípio é utilizado nas páginas administrativas, nas quais os dados
 \subsection{Interface Cartográfica e Ferramentas de Interação}
 \label{sec:interface-cartografica}
 
-A principal área de interação da plataforma corresponde à interface cartográfica, implementada com Leaflet e integrada ao React via biblioteca React-Leaflet. O mapa é construído a partir do componente \texttt{MapContainer} e utiliza camadas-base que dão contexto espacial à visualização, permitindo alternar entre OpenStreetMap, imagens de satélite e mapa topográfico. Além dessas fontes, o limite territorial do município de Sobral é apresentado como camada vetorial GeoJSON, servindo de referência espacial durante a exploração das informações.
+A principal área de interação da plataforma corresponde à interface cartográfica, implementada com Leaflet e integrada ao React via biblioteca React-Leaflet. O mapa é construído a partir do componente \texttt{MapContainer}, que reúne as camadas-base e os elementos geográficos utilizados na visualização das informações. A incorporação das camadas temáticas ocorre conforme sua origem geoespacial, sendo o Código \ref{cod:renderizacao-camadas-geojson} um trecho do componente \texttt{Map} que demonstra a seleção das camadas GeoJSON ativas e seu encaminhamento ao componente responsável pela representação cartográfica.
 
-As camadas temáticas são incorporadas ao mapa conforme sua origem geoespacial. Para os serviços WMS, utiliza-se o componente \texttt{WMSTileLayer}, que emprega os identificadores técnicos das camadas e as informações dos serviços cadastrados para realizar requisições ao \textit{endpoint} \texttt{/api/proxy-wms}. Já as camadas GeoJSON são carregadas a partir dos arquivos disponibilizados pela aplicação e representadas como elementos vetoriais pelo Leaflet, permitindo visualizar pontos, linhas e polígonos. Dessa forma, o usuário ativa ou desativa diferentes camadas pelo painel lateral, independentemente da origem dos dados.
+\noindent\begin{minipage}{\linewidth}
+\begin{lstlisting}[style=trechosTCC,language={},caption={Seleção e renderização das camadas GeoJSON ativas},label={cod:renderizacao-camadas-geojson}]
+{activeLayers
+  .filter((layer) => layer.source_format === "GEOJSON")
+  .map((layer) => (
+    <LocalGeoJSONLayer
+      key={layer.id}
+      layer={layer}
+      viewSettings={layerViewSettings[String(layer.id)]}
+    />
+  ))}
+\end{lstlisting}
+\noindent{\footnotesize Fonte: Elaborado pelo autor.\par}
+\end{minipage}
+
+\par\vspace{\baselineskip}
+
+Conforme apresentado no código, o componente \texttt{LocalGeoJSONLayer} recebe as informações da camada selecionada e suas respectivas configurações de visualização, sendo responsável pelo carregamento do arquivo geográfico e pela representação das geometrias no mapa. Essa organização permite visualizar pontos, linhas e polígonos, além de ajustar características como cores, espessura dos contornos e transparência do preenchimento, sem modificar os arquivos geográficos armazenados no servidor. Para os serviços WMS, utiliza-se o componente \texttt{WMSTileLayer}, que emprega os identificadores técnicos das camadas e as informações dos serviços cadastrados para realizar requisições ao \textit{endpoint} \texttt{/api/proxy-wms}.
+
+A interface cartográfica também utiliza camadas-base que dão contexto espacial à visualização, permitindo alternar entre OpenStreetMap, imagens de satélite e mapa topográfico. Além dessas fontes, o limite territorial do município de Sobral é apresentado como camada vetorial GeoJSON, servindo de referência espacial durante a exploração das informações. Dessa forma, o usuário pode ativar ou desativar diferentes camadas pelo painel lateral e modificar suas preferências de visualização, independentemente da origem dos dados geoespaciais utilizados na composição do mapa.
 
 Além da visualização das informações geográficas, a plataforma disponibiliza ferramentas de pesquisa de localização, medição de distâncias e áreas, gerenciamento de favoritos, limpeza dos elementos adicionados ao mapa, modo de tela cheia e impressão ou exportação da área cartográfica. A pesquisa utiliza um serviço de geocodificação para localizar endereços e pontos de interesse, enquanto as ferramentas de medição empregam recursos do Leaflet e bibliotecas auxiliares para realizar cálculos sobre as geometrias. A funcionalidade de impressão permite selecionar uma região do mapa e gerar arquivos em imagem ou PDF por meio de recursos integrados de captura de tela e geração de documentos no navegador.
 
 A interface também incorpora ferramentas para criação e edição de elementos vetoriais, permitindo desenhar pontos, linhas e polígonos no mapa. Essas operações possibilitam modificar geometrias, ajustar propriedades visuais e consultar informações como comprimento, área e perímetro, conforme a geometria. No ambiente administrativo, as geometrias criadas ou editadas podem ser convertidas para o formato GeoJSON e encaminhadas ao \textit{back-end} para armazenamento. Já as ferramentas de medição na interface pública permitem desenhar elementos para consulta de distâncias e áreas sem cadastrar uma camada, preservando o caráter público da consulta e restringindo a persistência às operações autorizadas.
-
 \section{Integração com Fontes de Dados Geoespaciais}
 \label{sec:integracao-geoserver}
 
@@ -567,26 +632,28 @@ Esse mecanismo permite utilizar diferentes camadas WMS a partir dos serviços ca
 
 Como alternativa complementar aos serviços WMS, foi implementado o suporte a arquivos GeoJSON, permitindo a utilização de dados vetoriais representados por pontos, linhas e polígonos. Esses arquivos podem ser incorporados à plataforma por meio das operações disponibilizadas no ambiente administrativo, sendo recebidos e armazenados pelo Laravel. Os metadados associados às camadas permanecem no MySQL, enquanto as geometrias e seus atributos são mantidos nos arquivos geográficos armazenados no servidor.
 
-Como exemplo, o Código-fonte \ref{cod:estrutura-geojson-sobral} apresenta a organização básica de uma feição GeoJSON para representar o limite municipal de Sobral. O objeto \texttt{properties} reúne os atributos descritivos, enquanto \texttt{geometry} indica o tipo de geometria e suas coordenadas. Trata-se de uma representação esquemática de um polígono, com vértices omitidos, e não de um arquivo completo válido para importação direta no ambiente administrativo.
+Como exemplo, o Código \ref{cod:estrutura-geojson-sobral} apresenta a organização básica de uma feição GeoJSON para representar o limite municipal de Sobral. O objeto \texttt{properties} reúne os atributos descritivos, enquanto \texttt{geometry} indica o tipo de geometria e suas coordenadas. Trata-se de uma representação esquemática de um polígono, com vértices omitidos, e não de um arquivo completo válido para importação direta no ambiente administrativo.
 
-\begin{lstlisting}[
-    caption={Estrutura ilustrativa de um GeoJSON para o limite municipal de Sobral},
-    label={cod:estrutura-geojson-sobral},
-    basicstyle=\ttfamily\footnotesize,
-    columns=fixed,
-    keepspaces=true,
-    breaklines=true
-]
+\noindent\begin{minipage}{\linewidth}
+\begin{lstlisting}[style=trechosTCC,language={},caption={Estrutura ilustrativa de um GeoJSON para o limite municipal de Sobral},label={cod:estrutura-geojson-sobral}]
 {
-  "type": "FeatureCollection",
-  "features": [{
-    "type": "Feature",
-    "properties": {"nome": "Sobral", "tipo": "Limite municipal"},
-    "geometry": {"type": "Polygon",
-                 "coordinates": [[[/* vertices omitidos */]]]}
-  }]
+    "type": "FeatureCollection",
+    "features": [{
+        "type": "Feature",
+        "properties": {
+            "nome": "Sobral",
+            "tipo": "Limite municipal"
+        },
+        "geometry": {
+            "type": "Polygon",
+            "coordinates": [[[/* vertices omitidos */]]]
+        }
+    }]
 }
 \end{lstlisting}
+\noindent{\footnotesize Fonte: Elaborado pelo autor.\par}
+\end{minipage}
+\par\vspace{\baselineskip}
 
 A disponibilização dos arquivos armazenados ocorre por meio da API, que oferece uma rota pública para consulta dos recursos associados às camadas publicadas. O ambiente administrativo também dispõe de operações protegidas para envio, listagem e pré-visualização dos arquivos GeoJSON. Após o carregamento dos dados, o Leaflet interpreta as geometrias no navegador e realiza sua representação cartográfica, possibilitando consultar os atributos descritivos associados a cada feição selecionada no mapa.
 
@@ -621,7 +688,7 @@ Essa estratégia também reduz a exposição de informações sensíveis no cód
 \subsection{Ambientes de Desenvolvimento e Produção}
 \label{sec:ambientes-execucao}
 
-Durante o desenvolvimento, os componentes da plataforma podem ser executados de maneira independente. O \textit{front-end} utiliza o servidor de desenvolvimento disponibilizado pelo Vite, enquanto a API Laravel é executada em seu próprio ambiente e o GeoServer permanece disponível como serviço geoespacial externo. Os arquivos GeoJSON, por sua vez, são gerenciados pelo \textit{back-end}, permitindo que as camadas vetoriais armazenadas pela aplicação sejam utilizadas de forma independente dos serviços WMS externos.
+Durante o desenvolvimento, os componentes da plataforma podem ser executados de maneira independente. O \textit{front-end} utiliza o servidor de desenvolvimento disponibilizado pelo Vite, enquanto a API Laravel é executada em seu próprio ambiente e o GeoServer é tratado como um serviço geoespacial externo à aplicação. Os arquivos GeoJSON, por sua vez, são gerenciados pelo \textit{back-end}, permitindo que as camadas vetoriais armazenadas pela plataforma sejam utilizadas de forma independente da disponibilidade dos serviços WMS externos.
 
 Essa separação exige que os endereços utilizados na comunicação entre os componentes sejam configurados de acordo com o ambiente. Em desenvolvimento, o cliente utiliza um endereço local para acesso à API, enquanto em produção passa a utilizar o endereço público do \textit{back-end}. De modo similar, o Laravel deve possuir acesso aos serviços WMS externos e aos arquivos GeoJSON das camadas. A distinção entre esses ambientes reforça o desacoplamento arquitetural do projeto, permitindo configurar e atualizar \textit{front-end}, \textit{back-end} e fontes geoespaciais sem modificar os demais componentes.
 
@@ -637,17 +704,14 @@ O GeoServer permanece tratado como um serviço externo à infraestrutura diretam
 \section{Procedimentos de Verificação}
 \label{sec:procedimentos-verificacao}
 
-Após a implementação e a integração dos principais componentes da plataforma, foram realizados procedimentos de verificação para analisar o funcionamento das funcionalidades desenvolvidas e a comunicação entre \textit{front-end}, API, banco de dados e fontes geoespaciais. Essa etapa ocorreu de forma incremental ao longo do desenvolvimento, permitindo verificar recursos isoladamente e, depois, em conjunto com os demais componentes. O procedimento concentrou-se em cenários representativos de uso, observando se as ações na interface produziam os comportamentos esperados e se as informações percorriam corretamente toda a arquitetura.
-
-A verificação funcional contemplou as principais operações da interface pública, incluindo carregamento e organização das camadas, ativação e desativação, pesquisa de localizações, ferramentas de medição, favoritos, impressão, limpeza do mapa, modo de tela cheia e formulário de contato. Também foram observados o comportamento responsivo em diferentes dimensões de tela e, no ambiente administrativo, os fluxos de autenticação, aprovação, controle de acesso, gerenciamento de registros e criação, edição e armazenamento de feições geográficas.
-
-Nos fluxos de integração, foram observadas a comunicação entre React e Laravel, a persistência das informações administrativas no MySQL e a disponibilização das camadas geoespaciais. Para os serviços WMS, verificou-se o comportamento das requisições intermediadas pelo Laravel e sua comunicação com o GeoServer. Quanto aos arquivos GeoJSON, foram verificados os procedimentos de envio, armazenamento, recuperação e visualização das geometrias no mapa, incluindo o uso das camadas independentemente dos serviços WMS. A Tabela \ref{tab:procedimentos-verificacao} sintetiza os principais aspectos e procedimentos avaliados nessa etapa.
+Os procedimentos de verificação foram conduzidos de maneira incremental durante o desenvolvimento, abrangendo testes funcionais e de integração predominantemente manuais. A execução de cenários representativos de uso permitiu observar o comportamento das funcionalidades isoladas e das operações completas envolvendo o \textit{front-end}, a API, o banco de dados e as fontes de informações geoespaciais. A Tabela \ref{tab:procedimentos-verificacao} sintetiza os principais aspectos considerados nessas verificações.
 
 \begin{table}[!htbp]
     \captionsetup{width=15cm}
     \Caption{\label{tab:procedimentos-verificacao} Aspectos considerados na verificação da plataforma}
     \IBGEtab{}{
         \small
+        \renewcommand{\arraystretch}{0.95}
         \begin{tabular}{
             >{\raggedright\arraybackslash}p{3.9cm}
             >{\raggedright\arraybackslash}p{10.5cm}
@@ -658,19 +722,19 @@ Nos fluxos de integração, foram observadas a comunicação entre React e Larav
             \midrule \midrule
 
             Interface pública &
-            Execução das funcionalidades de navegação, pesquisa, medição, favoritos, impressão e demais ferramentas cartográficas. \\
+            Testes funcionais de navegação, pesquisa, medição, favoritos, impressão e demais ferramentas cartográficas. \\
             \midrule
 
             Camadas cartográficas &
-            Ativação e desativação das camadas, observando o carregamento das representações WMS e dos arquivos GeoJSON. \\
+            Verificação da ativação, desativação e representação das camadas WMS e GeoJSON. \\
             \midrule
 
             Ambiente administrativo &
-            Verificação das operações de gerenciamento de categorias, subcategorias, camadas e da criação, edição e armazenamento de feições GeoJSON. \\
+            Testes funcionais de gestão de categorias, subcategorias e camadas, com criação, edição e armazenamento de feições GeoJSON. \\
             \midrule
 
             Comunicação com a API &
-            Execução das requisições do cliente e verificação das respostas utilizadas na interface e no carregamento dos dados geográficos. \\
+            Testes de integração das requisições realizadas pelo cliente e das respostas fornecidas pelo servidor. \\
             \midrule
 
             Persistência &
@@ -678,15 +742,15 @@ Nos fluxos de integração, foram observadas a comunicação entre React e Larav
             \midrule
 
             Autenticação e acesso &
-            Verificação dos fluxos de \textit{login}, aprovação de usuários, autenticação por \textit{token} e acesso às funcionalidades protegidas. \\
+            Verificação do \textit{login}, da aprovação de usuários, da autenticação por \textit{token} e do acesso às funcionalidades protegidas. \\
             \midrule
 
             Responsividade &
-            Observação do comportamento dos principais componentes da interface em diferentes dimensões de tela. \\
+            Observação do comportamento dos componentes da interface em diferentes dimensões de tela. \\
             \midrule
 
             Integração geral &
-            Execução de fluxos envolvendo React, Laravel, MySQL e fontes geoespaciais WMS e GeoJSON. \\
+            Execução de cenários completos envolvendo React, Laravel, MySQL e fontes geoespaciais WMS e GeoJSON. \\
 
             \bottomrule
         \end{tabular}
@@ -695,23 +759,22 @@ Nos fluxos de integração, foram observadas a comunicação entre React e Larav
     }
 \end{table}
 
-Os resultados desses procedimentos são apresentados no capítulo de Resultados e Discussão, juntamente com as evidências das funcionalidades implementadas e sua relação com os requisitos definidos. Dessa forma, a etapa de verificação fornece subsídios para analisar o atendimento aos requisitos funcionais e não funcionais, bem como identificar limitações observadas durante a execução e a integração dos componentes da plataforma.
-
 \FloatBarrier
+
+Os testes funcionais concentraram-se na verificação do comportamento das funcionalidades em relação aos requisitos estabelecidos. Na interface pública, foram avaliados o carregamento e a organização das camadas, a ativação e desativação dos recursos geográficos, a pesquisa de localizações, as ferramentas de medição, os favoritos, a impressão, a limpeza do mapa, o modo de tela cheia e o formulário de contato. Também foram verificados o comportamento responsivo em diferentes dimensões de tela e, no ambiente administrativo, os mecanismos de autenticação, aprovação de usuários, controle de acesso, gerenciamento de registros e operações de criação, edição e armazenamento de feições geográficas.
+
+Os testes de integração contemplaram a comunicação entre React e Laravel, a persistência dos registros no MySQL e a disponibilização dos dados geoespaciais. Entre os cenários verificados estão o cadastro de uma camada GeoJSON, o armazenamento do arquivo e de seus metadados e sua posterior recuperação e representação no mapa. Também foram observadas as requisições WMS intermediadas pelo Laravel e as respectivas respostas do GeoServer, bem como o carregamento e a visualização das camadas GeoJSON sem depender da disponibilidade dos serviços geoespaciais externos.
+
+As verificações funcionais e de integração contribuíram para identificar inconsistências e orientar ajustes durante o desenvolvimento da plataforma. As evidências do atendimento aos requisitos são apresentadas no capítulo de Resultados e Discussão, sendo a análise técnica complementada pela avaliação exploratória de usabilidade com usuários.
+\FloatBarrier
+
 \subsection{Avaliação Exploratória com Usuários}
 \label{sec:avaliacao-usuarios-metodologia}
 
-Além das verificações técnicas, foi conduzida uma avaliação exploratória de usabilidade para investigar a facilidade de uso das funcionalidades públicas e administrativas da plataforma, considerando os conceitos de eficácia, eficiência e satisfação apresentados na Seção \ref{sec:usabilidade}. O procedimento contou com a participação voluntária de pessoas convidadas com diferentes níveis de familiaridade com mapas digitais e aplicações \textit{web}, sem pretensão de representar estatisticamente todos os possíveis usuários do sistema. A análise concentrou-se nas respostas sobre a conclusão das tarefas e nas percepções dos participantes, sem medição sistemática do tempo necessário para executá-las.
+Além das verificações técnicas, foi conduzida uma avaliação exploratória de usabilidade das funcionalidades públicas e administrativas da plataforma, considerando os conceitos de eficácia, eficiência e satisfação apresentados na Seção 2.7. O procedimento contou com participantes voluntários com diferentes níveis de familiaridade com mapas digitais e aplicações \textit{web}, sem pretensão de representatividade estatística. A análise considerou a conclusão relatada das tarefas e as percepções dos participantes, sem medição sistemática do tempo de execução.
 
-Para orientar a interação, foi elaborado um guia de teste contendo os objetivos da atividade e tarefas representativas de uso: acesso à plataforma, exploração de camadas temáticas, utilização das ferramentas cartográficas públicas e gerenciamento de camadas no ambiente administrativo. Na etapa de cadastro, os participantes puderam optar entre enviar um arquivo GeoJSON de exemplo disponibilizado via Google Drive ou criar uma nova camada diretamente no editor cartográfico. O roteiro também contemplou operações de consulta, edição e exclusão dos registros criados durante o teste, abrangendo diferentes etapas do fluxo administrativo.
+Para orientar a interação, foi elaborado um guia de teste com os objetivos da atividade e tarefas representativas de uso, abrangendo o acesso à plataforma, a exploração de camadas temáticas, a utilização das ferramentas cartográficas e o gerenciamento administrativo. Os participantes puderam cadastrar uma camada utilizando um arquivo GeoJSON disponibilizado via Google Drive ou criando feições diretamente no editor cartográfico. O roteiro também contemplou a consulta, a edição e a exclusão dos registros criados durante o teste.
 
-Após a realização do roteiro de teste, mesmo quando alguma atividade não pôde ser concluída, os participantes responderam a um questionário eletrônico elaborado no Google Forms, com uma pergunta inicial de consentimento voluntário. O instrumento, apresentado na íntegra no Apêndice~\ref{ap:questionario-usabilidade}, foi organizado em blocos temáticos que contemplam o perfil e o dispositivo utilizado, a avaliação da interface cartográfica pública sem autenticação, a experiência no ambiente administrativo de camadas e a percepção geral sobre facilidade de uso, utilidade, satisfação e intenção de reutilização da plataforma.
+Após a execução do roteiro, mesmo quando alguma atividade não foi concluída, os participantes responderam a um questionário eletrônico elaborado no Google Forms, com uma pergunta inicial de consentimento voluntário. O instrumento, apresentado na íntegra no Apêndice A, contemplou o perfil e o dispositivo utilizado, a experiência com a interface cartográfica pública sem autenticação e com o gerenciamento administrativo de camadas, além da percepção geral sobre facilidade de uso, utilidade, satisfação e intenção de reutilização da plataforma.
 
-As afirmações avaliativas empregaram uma escala de concordância de 1 a 5, na qual 1 corresponde a ``Discordo totalmente'' e 5 a ``Concordo totalmente'', complementadas por questões objetivas sobre a forma de criação das camadas, a conclusão das atividades propostas e as etapas de maior dificuldade, além de um campo opcional para comentários. A conclusão das tarefas foi registrada a partir das respostas declaradas pelos próprios participantes. Os dados foram examinados de forma descritiva e agrupada, considerando a distribuição das avaliações, a conclusão relatada das atividades e as percepções qualitativas, posteriormente discutidas no capítulo de Resultados e Discussão.
-
-\section{Considerações do Capítulo}
-\label{sec:consideracoes-metodologia}
-
-Este capítulo apresentou os procedimentos metodológicos e as principais decisões adotadas no desenvolvimento do ``Sobral em Mapas''. Foram descritos a caracterização da pesquisa, os requisitos da plataforma, a arquitetura da solução e a modelagem dos dados administrativos, destacando a separação entre a interface em React, a API Laravel, o banco MySQL e as diferentes fontes geoespaciais. Também foram detalhados o desenvolvimento do \textit{back-end} e do \textit{front-end}, incluindo persistência, autenticação, controle de acesso, comunicação com a API e os principais recursos de interação cartográfica.
-
-Além disso, foram apresentados a integração com os serviços WMS do GeoServer e o suporte a arquivos GeoJSON, ampliando as formas de disponibilização de informações geográficas. Abordaram-se ainda a conteinerização da aplicação com Docker, a configuração dos ambientes de execução e a implantação independente em nuvem. Por fim, descreveram-se os procedimentos de verificação técnica e a metodologia da avaliação exploratória com usuários. Com base nessa estrutura, o capítulo seguinte apresenta os resultados da implementação, o atendimento aos requisitos, os achados da avaliação com usuários e as limitações identificadas.
+As afirmações avaliativas utilizaram uma escala de concordância de 1 a 5, na qual 1 corresponde a ``Discordo totalmente'' e 5 a ``Concordo totalmente''. O questionário também incluiu questões objetivas sobre a criação de camadas, a conclusão das atividades e as dificuldades encontradas, além de um campo opcional para comentários. Os dados declarados pelos participantes foram analisados de forma descritiva e agrupada, considerando a distribuição das avaliações, a conclusão das tarefas e as percepções qualitativas, discutidas no capítulo de Resultados e Discussão.

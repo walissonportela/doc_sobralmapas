@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.1)  4 DEC 2026 18:55
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.1)  18 DEC 2026 05:28
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1155,18 +1155,18 @@ LaTeX Info: Redefining \microtypesetup on input line 3065.
 \glo@main@file=\write5
 \openout5 = `documento.glo'.
 
-Package glossaries Info: Writing glossary file documento.glo on input line 60.
+Package glossaries Info: Writing glossary file documento.glo on input line 82.
 \glo@acronym@file=\write6
 \openout6 = `documento.acn'.
 
-Package glossaries Info: Writing glossary file documento.acn on input line 60.
+Package glossaries Info: Writing glossary file documento.acn on input line 82.
 )
 \documento@idxfile=\write7
 \openout7 = `documento.idx'.
 
 
 Writing index file documento.idx 
-LaTeX Font Info:    Trying to load font information for T1+ptm on input line 222.
+LaTeX Font Info:    Trying to load font information for T1+ptm on input line 223.
 (C:\Users\walis\AppData\Roaming\MiKTeX\tex/latex/psnfss\t1ptm.fd
 File: t1ptm.fd 2001/06/04 font definitions for T1/ptm.
 )
@@ -1180,25 +1180,25 @@ Package babel Info: 'brazil' activates 'portuges' shorthands.
 )
 \openout1 = `documento.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 222.
-LaTeX Font Info:    ... okay on input line 222.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 222.
-LaTeX Font Info:    ... okay on input line 222.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 222.
-LaTeX Font Info:    ... okay on input line 222.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 222.
-LaTeX Font Info:    ... okay on input line 222.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 222.
-LaTeX Font Info:    ... okay on input line 222.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 222.
-LaTeX Font Info:    ... okay on input line 222.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 222.
-LaTeX Font Info:    ... okay on input line 222.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 222.
-LaTeX Font Info:    ... okay on input line 222.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 222.
-LaTeX Font Info:    ... okay on input line 222.
-Package hyperref Info: Link coloring OFF on input line 222.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 223.
+LaTeX Font Info:    ... okay on input line 223.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 223.
+LaTeX Font Info:    ... okay on input line 223.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 223.
+LaTeX Font Info:    ... okay on input line 223.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 223.
+LaTeX Font Info:    ... okay on input line 223.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 223.
+LaTeX Font Info:    ... okay on input line 223.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 223.
+LaTeX Font Info:    ... okay on input line 223.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 223.
+LaTeX Font Info:    ... okay on input line 223.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 223.
+LaTeX Font Info:    ... okay on input line 223.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 223.
+LaTeX Font Info:    ... okay on input line 223.
+Package hyperref Info: Link coloring OFF on input line 223.
 \myptabbox=\box89
 \myptabboxwidth=\skip315
  (C:\Program Files\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
@@ -1240,13 +1240,13 @@ Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
 )
 Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
 ))
-LaTeX Info: Redefining \microtypecontext on input line 222.
-Package microtype Info: Applying patch `item' on input line 222.
-Package microtype Info: Applying patch `toc' on input line 222.
-Package microtype Info: Applying patch `eqnum' on input line 222.
-Package microtype Info: Applying patch `footnote' on input line 222.
-Package microtype Info: Applying patch `verbatim' on input line 222.
-LaTeX Info: Redefining \microtypesetup on input line 222.
+LaTeX Info: Redefining \microtypecontext on input line 223.
+Package microtype Info: Applying patch `item' on input line 223.
+Package microtype Info: Applying patch `toc' on input line 223.
+Package microtype Info: Applying patch `eqnum' on input line 223.
+Package microtype Info: Applying patch `footnote' on input line 223.
+Package microtype Info: Applying patch `verbatim' on input line 223.
+LaTeX Info: Redefining \microtypesetup on input line 223.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -1263,23 +1263,23 @@ File: mt-ptm.cfg 2006/04/20 v1.7 microtype config. file: Times (RS)
 <lib/logo-ufc.png, id=3, 489.83pt x 732.7375pt>
 File: lib/logo-ufc.png Graphic file (type png)
 <use lib/logo-ufc.png>
-Package pdftex.def Info: lib/logo-ufc.png  used on input line 225.
+Package pdftex.def Info: lib/logo-ufc.png  used on input line 226.
 (pdftex.def)             Requested size: 48.98586pt x 73.27803pt.
  [1
 
 \openout4 = `documento.ist'.
 
 {C:/Users/walis/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Program Files/MiKTeX/fonts/enc/dvips/base/8r.enc} <./lib/logo-ufc.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 226--226
+Underfull \hbox (badness 10000) in paragraph at lines 227--227
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 226--226
+Underfull \hbox (badness 10000) in paragraph at lines 227--227
 
  []
 
-LaTeX Font Info:    Trying to load font information for OT1+ztmcm on input line 226.
+LaTeX Font Info:    Trying to load font information for OT1+ztmcm on input line 227.
 (C:\Users\walis\AppData\Roaming\MiKTeX\tex/latex/psnfss\ot1ztmcm.fd
 File: ot1ztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OT1/ztmcm.
 )
@@ -1287,15 +1287,15 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `ztmcm' (encoding: OT1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-LaTeX Font Info:    Trying to load font information for OML+ztmcm on input line 226.
+LaTeX Font Info:    Trying to load font information for OML+ztmcm on input line 227.
  (C:\Users\walis\AppData\Roaming\MiKTeX\tex/latex/psnfss\omlztmcm.fd
 File: omlztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OML/ztmcm.
 )
-LaTeX Font Info:    Trying to load font information for OMS+ztmcm on input line 226.
+LaTeX Font Info:    Trying to load font information for OMS+ztmcm on input line 227.
  (C:\Users\walis\AppData\Roaming\MiKTeX\tex/latex/psnfss\omsztmcm.fd
 File: omsztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OMS/ztmcm.
 )
-LaTeX Font Info:    Trying to load font information for OMX+ztmcm on input line 226.
+LaTeX Font Info:    Trying to load font information for OMX+ztmcm on input line 227.
  (C:\Users\walis\AppData\Roaming\MiKTeX\tex/latex/psnfss\omxztmcm.fd
 File: omxztmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OMX/ztmcm.
 ) (C:\Users\walis\AppData\Roaming\MiKTeX\tex/latex/microtype\mt-msa.cfg
@@ -1303,18 +1303,18 @@ File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 ) (C:\Users\walis\AppData\Roaming\MiKTeX\tex/latex/microtype\mt-msb.cfg
 File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )
-LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 226.
+LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 227.
  (C:\Users\walis\AppData\Roaming\MiKTeX\tex/latex/psnfss\ot1ptm.fd
 File: ot1ptm.fd 2001/06/04 font definitions for OT1/ptm.
 )
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <12> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 226.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 227.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <9> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 226.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 227.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 226.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 227.
 
-Overfull \hbox (4.56003pt too wide) in paragraph at lines 226--226
+Overfull \hbox (4.56003pt too wide) in paragraph at lines 227--227
 []|  |  $[]$ 
  []
 
@@ -1322,37 +1322,37 @@ Overfull \hbox (4.56003pt too wide) in paragraph at lines 226--226
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.226 	\imprimirfolhaderosto{}
+l.227 	\imprimirfolhaderosto{}
                                [1
 
 
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 229--229
+Underfull \hbox (badness 10000) in paragraph at lines 230--230
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 229--229
+Underfull \hbox (badness 10000) in paragraph at lines 230--230
 
  []
 
 
-Overfull \hbox (4.56003pt too wide) in paragraph at lines 229--229
+Overfull \hbox (4.56003pt too wide) in paragraph at lines 230--230
 []|  |  $[]$ 
  []
 
 [2
 
 ] (1-pre-textuais/dedicatoria.tex)
-Overfull \hbox (4.56003pt too wide) in paragraph at lines 230--231
+Overfull \hbox (4.56003pt too wide) in paragraph at lines 231--232
 []|  |  $[]$
  []
 
 [3] (1-pre-textuais/agradecimentos.tex) [4
 
 ] (1-pre-textuais/epigrafe.tex)
-Overfull \hbox (4.56003pt too wide) in paragraph at lines 232--233
+Overfull \hbox (4.56003pt too wide) in paragraph at lines 233--234
 []|  |  $[]$
  []
 
@@ -1376,171 +1376,209 @@ LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 39
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 ) [16]) (2-textuais/2-fundamentacao-teorica.tex [17]
 Cap\'{\i }tulo 2.
+<figuras/sobreposicao-camadas.png, id=393, 335.00156pt x 319.94531pt>
+File: figuras/sobreposicao-camadas.png Graphic file (type png)
+<use figuras/sobreposicao-camadas.png>
+Package pdftex.def Info: figuras/sobreposicao-camadas.png  used on input line 14.
+(pdftex.def)             Requested size: 227.62206pt x 217.38905pt.
 [18
 
-]
+ <./figuras/sobreposicao-camadas.png>]
 
 pdfTeX warning: pdflatex (file ./figuras/dados-vetoriais-matriciais.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/dados-vetoriais-matriciais.pdf, id=394, 1238.6275pt x 689.57625pt>
+<figuras/dados-vetoriais-matriciais.pdf, id=404, 1625.07124pt x 974.64125pt>
 File: figuras/dados-vetoriais-matriciais.pdf Graphic file (type pdf)
 <use figuras/dados-vetoriais-matriciais.pdf>
-Package pdftex.def Info: figuras/dados-vetoriais-matriciais.pdf  used on input line 23.
-(pdftex.def)             Requested size: 364.19667pt x 202.76033pt.
+Package pdftex.def Info: figuras/dados-vetoriais-matriciais.pdf  used on input line 31.
+(pdftex.def)             Requested size: 309.56265pt x 185.65965pt.
 [19 <./figuras/dados-vetoriais-matriciais.pdf>]
-<figuras/coordenadas-geograficas.png, id=410, 709.65125pt x 435.6275pt>
+<figuras/coordenadas-geograficas.png, id=423, 709.65125pt x 435.6275pt>
 File: figuras/coordenadas-geograficas.png Graphic file (type png)
 <use figuras/coordenadas-geograficas.png>
-Package pdftex.def Info: figuras/coordenadas-geograficas.png  used on input line 36.
+Package pdftex.def Info: figuras/coordenadas-geograficas.png  used on input line 53.
 (pdftex.def)             Requested size: 318.66948pt x 195.62508pt.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `cmtt' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
- [20 <./figuras/coordenadas-geograficas.png (PNG copy)>] [21]
+ [20 <./figuras/coordenadas-geograficas.png (PNG copy)>] [21] [22]
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 129.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 142.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7.4> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 129.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 142.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <6> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 129.
- [22] [23]
-Overfull \hbox (5.10732pt too wide) in paragraph at lines 191--191
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 142.
+
+Overfull \hbox (6.53004pt too wide) in paragraph at lines 142--142
 [] [] 
  []
 
-[24] [25] [26]
-Overfull \hbox (6.53004pt too wide) in paragraph at lines 285--285
+[23]
+
+pdfTeX warning: pdflatex (file ./figuras/arquitetura-desacoplada.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figuras/arquitetura-desacoplada.pdf, id=496, 1124.2pt x 652.4375pt>
+File: figuras/arquitetura-desacoplada.pdf Graphic file (type pdf)
+<use figuras/arquitetura-desacoplada.pdf>
+Package pdftex.def Info: figuras/arquitetura-desacoplada.pdf  used on input line 224.
+(pdftex.def)             Requested size: 364.19667pt x 211.3627pt.
+[24] [25 <./figuras/arquitetura-desacoplada.pdf>] [26] [27]
+Overfull \hbox (6.53004pt too wide) in paragraph at lines 327--327
 [] [] 
  []
 
-[27] [28]) (2-textuais/3-metodologia.tex [29]
+[28] [29]) (2-textuais/3-metodologia.tex [30]
 Cap\'{\i }tulo 3.
-[30
 
-] [31]
+
+pdfTeX warning: pdflatex (file ./figuras/etapas-metodologicas.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figuras/etapas-metodologicas.pdf, id=830, 1164.35pt x 339.2675pt>
+File: figuras/etapas-metodologicas.pdf Graphic file (type pdf)
+<use figuras/etapas-metodologicas.pdf>
+Package pdftex.def Info: figuras/etapas-metodologicas.pdf  used on input line 16.
+(pdftex.def)             Requested size: 437.0374pt x 127.33888pt.
+[31
+
+ <./figuras/etapas-metodologicas.pdf>]
 
 pdfTeX warning: pdflatex (file ./figuras/arquitetura-geral.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/arquitetura-geral.pdf, id=581, 1035.87pt x 732.7375pt>
+<figuras/arquitetura-geral.pdf, id=1158, 1035.87pt x 732.7375pt>
 File: figuras/arquitetura-geral.pdf Graphic file (type pdf)
 <use figuras/arquitetura-geral.pdf>
-Package pdftex.def Info: figuras/arquitetura-geral.pdf  used on input line 61.
+Package pdftex.def Info: figuras/arquitetura-geral.pdf  used on input line 33.
 (pdftex.def)             Requested size: 437.0374pt x 309.14523pt.
-[32 <./figuras/arquitetura-geral.pdf>]
+[32 <./figuras/arquitetura-geral.pdf>] [33] [34]
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10.95> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 151.
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 135.
 LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <8> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 151.
- [33] [34] [35] [36]
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 135.
+ [35] [36]
 
-pdfTeX warning: pdflatex (file ./figuras/fluxo-comunicacao.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/fluxo-comunicacao.pdf, id=1583, 614.295pt x 809.0225pt>
-File: figuras/fluxo-comunicacao.pdf Graphic file (type pdf)
-<use figuras/fluxo-comunicacao.pdf>
-Package pdftex.def Info: figuras/fluxo-comunicacao.pdf  used on input line 245.
-(pdftex.def)             Requested size: 300.46277pt x 395.70851pt.
-[37 <./figuras/fluxo-comunicacao.pdf>]
+pdfTeX warning: pdflatex (file ./figuras/uml-componentes.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figuras/uml-componentes.pdf, id=2165, 1003.75pt x 399.4925pt>
+File: figuras/uml-componentes.pdf Graphic file (type pdf)
+<use figuras/uml-componentes.pdf>
+Package pdftex.def Info: figuras/uml-componentes.pdf  used on input line 218.
+(pdftex.def)             Requested size: 455.24411pt x 181.19026pt.
+[37 <./figuras/uml-componentes.pdf>]
+
+pdfTeX warning: pdflatex (file ./figuras/uml-sequencia.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figuras/uml-sequencia.pdf, id=2493, 1084.05pt x 662.475pt>
+File: figuras/uml-sequencia.pdf Graphic file (type pdf)
+<use figuras/uml-sequencia.pdf>
+Package pdftex.def Info: figuras/uml-sequencia.pdf  used on input line 235.
+(pdftex.def)             Requested size: 455.24411pt x 278.20728pt.
+[38 <./figuras/uml-sequencia.pdf>]
 
 pdfTeX warning: pdflatex (file ./figuras/modelo-entidade-relacionamento.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/modelo-entidade-relacionamento.pdf, id=1910, 1062.97125pt x 834.11626pt>
+<figuras/modelo-entidade-relacionamento.pdf, id=3037, 1062.97125pt x 834.11626pt>
 File: figuras/modelo-entidade-relacionamento.pdf Graphic file (type pdf)
 <use figuras/modelo-entidade-relacionamento.pdf>
-Package pdftex.def Info: figuras/modelo-entidade-relacionamento.pdf  used on input line 260.
+Package pdftex.def Info: figuras/modelo-entidade-relacionamento.pdf  used on input line 262.
 (pdftex.def)             Requested size: 336.88313pt x 264.35168pt.
-[38 <./figuras/modelo-entidade-relacionamento.pdf>] [39] [40]
-Overfull \hbox (2.12018pt too wide) in paragraph at lines 356--357
+[39] [40 <./figuras/modelo-entidade-relacionamento.pdf>] [41] [42]
+Overfull \hbox (2.12018pt too wide) in paragraph at lines 358--359
 \T1/ptm/m/n/12 (-20) res, mo-de-los e \T1/ptm/m/it/12 (-20) mid-dlewa-res\T1/ptm/m/n/12 (-20) . As ro-tas são de-cla-ra-das prin-ci-pal-mente no ar-quivo \T1/cmtt/m/n/12 routes/api.php\T1/ptm/m/n/12 (-20) ,
  []
 
-[41] [42] [43] [44] [45] [46] [47] [48] [49] [50] [51] [52] [53] [54] [55] [56]) (2-textuais/4-resultados.tex [57]
+[43] (C:\Program Files\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+) (C:\Program Files\MiKTeX\tex/latex/listings\lstlang2.sty
+File: lstlang2.sty 2025/11/14 1.11b listings language file
+)
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `cmtt' (encoding: TS1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+ [44] [45] [46] [47] [48] [49] [50] [51] [52] [53] [54] [55] [56] [57] [58] [59]) (2-textuais/4-resultados.tex [60]
 Cap\'{\i }tulo 4.
-<figuras/interface-principal.png, id=2262, 1436.36626pt x 685.8122pt>
+<figuras/interface-principal.png, id=3445, 1436.36626pt x 685.8122pt>
 File: figuras/interface-principal.png Graphic file (type png)
 <use figuras/interface-principal.png>
 Package pdftex.def Info: figuras/interface-principal.png  used on input line 14.
 (pdftex.def)             Requested size: 446.13727pt x 213.0077pt.
-[58
+[61
 
  <./figuras/interface-principal.png>]
-<figuras/responsividade-mobile.png, id=2270, 1296.845pt x 874.26625pt>
+<figuras/responsividade-mobile.png, id=3453, 1296.845pt x 874.26625pt>
 File: figuras/responsividade-mobile.png Graphic file (type png)
 <use figuras/responsividade-mobile.png>
 Package pdftex.def Info: figuras/responsividade-mobile.png  used on input line 26.
 (pdftex.def)             Requested size: 446.13727pt x 300.7684pt.
- [59 <./figuras/responsividade-mobile.png>]
-<figuras/organizacao-camadas.png, id=2277, 1439.3775pt x 686.565pt>
+ [62 <./figuras/responsividade-mobile.png>]
+<figuras/organizacao-camadas.png, id=3460, 1439.3775pt x 686.565pt>
 File: figuras/organizacao-camadas.png Graphic file (type png)
 <use figuras/organizacao-camadas.png>
 Package pdftex.def Info: figuras/organizacao-camadas.png  used on input line 44.
 (pdftex.def)             Requested size: 446.13727pt x 212.80151pt.
- [60 <./figuras/organizacao-camadas.png>]
-<figuras/visualizacao-geoespacial.png, id=2285, 1436.36626pt x 685.05937pt>
+ [63 <./figuras/organizacao-camadas.png>]
+<figuras/visualizacao-geoespacial.png, id=3467, 1436.36626pt x 685.05937pt>
 File: figuras/visualizacao-geoespacial.png Graphic file (type png)
 <use figuras/visualizacao-geoespacial.png>
 Package pdftex.def Info: figuras/visualizacao-geoespacial.png  used on input line 62.
 (pdftex.def)             Requested size: 446.13727pt x 212.77388pt.
- [61 <./figuras/visualizacao-geoespacial.png>]
-<figuras/medicao-impressao.png, id=2292, 1431.84938pt x 686.565pt>
+ [64 <./figuras/visualizacao-geoespacial.png>]
+<figuras/medicao-impressao.png, id=3474, 1431.84938pt x 686.565pt>
 File: figuras/medicao-impressao.png Graphic file (type png)
 <use figuras/medicao-impressao.png>
 Package pdftex.def Info: figuras/medicao-impressao.png  used on input line 80.
 (pdftex.def)             Requested size: 446.13727pt x 213.91199pt.
- [62 <./figuras/medicao-impressao.png>]
-<figuras/gerenciamento-camadas.png, id=2299, 1443.14156pt x 685.8122pt>
+ [65 <./figuras/medicao-impressao.png>]
+<figuras/gerenciamento-camadas.png, id=3481, 1443.14156pt x 685.8122pt>
 File: figuras/gerenciamento-camadas.png Graphic file (type png)
 <use figuras/gerenciamento-camadas.png>
 Package pdftex.def Info: figuras/gerenciamento-camadas.png  used on input line 98.
 (pdftex.def)             Requested size: 446.13727pt x 212.01357pt.
- [63 <./figuras/gerenciamento-camadas.png>]
-<figuras/cadastro-geojson.png, id=2306, 1434.86063pt x 684.30656pt>
+ [66 <./figuras/gerenciamento-camadas.png>]
+<figuras/cadastro-geojson.png, id=3489, 1434.86063pt x 684.30656pt>
 File: figuras/cadastro-geojson.png Graphic file (type png)
 <use figuras/cadastro-geojson.png>
 Package pdftex.def Info: figuras/cadastro-geojson.png  used on input line 108.
 (pdftex.def)             Requested size: 446.13727pt x 212.76978pt.
-<figuras/editor-geojson.png, id=2308, 1436.36626pt x 686.565pt>
+<figuras/editor-geojson.png, id=3491, 1436.36626pt x 686.565pt>
 File: figuras/editor-geojson.png Graphic file (type png)
 <use figuras/editor-geojson.png>
 Package pdftex.def Info: figuras/editor-geojson.png  used on input line 120.
 (pdftex.def)             Requested size: 446.13727pt x 213.24152pt.
- [64 <./figuras/cadastro-geojson.png>]
-<figuras/implantacao-vercel.png, id=2317, 1438.6247pt x 690.32906pt>
+ [67 <./figuras/cadastro-geojson.png>]
+<figuras/implantacao-vercel.png, id=3500, 1438.6247pt x 690.32906pt>
 File: figuras/implantacao-vercel.png Graphic file (type png)
 <use figuras/implantacao-vercel.png>
-Package pdftex.def Info: figuras/implantacao-vercel.png  used on input line 138.
+Package pdftex.def Info: figuras/implantacao-vercel.png  used on input line 137.
 (pdftex.def)             Requested size: 351.51125pt x 168.67389pt.
-<figuras/implantacao-railway.png, id=2318, 1440.13031pt x 687.31781pt>
+<figuras/implantacao-railway.png, id=3501, 1440.13031pt x 687.31781pt>
 File: figuras/implantacao-railway.png Graphic file (type png)
 <use figuras/implantacao-railway.png>
-Package pdftex.def Info: figuras/implantacao-railway.png  used on input line 142.
+Package pdftex.def Info: figuras/implantacao-railway.png  used on input line 141.
 (pdftex.def)             Requested size: 353.41734pt x 168.67226pt.
-<figuras/implantacao-docker.png, id=2319, 1444.64719pt x 688.82344pt>
+<figuras/implantacao-docker.png, id=3502, 1444.64719pt x 688.82344pt>
 File: figuras/implantacao-docker.png Graphic file (type png)
 <use figuras/implantacao-docker.png>
-Package pdftex.def Info: figuras/implantacao-docker.png  used on input line 146.
+Package pdftex.def Info: figuras/implantacao-docker.png  used on input line 145.
 (pdftex.def)             Requested size: 353.75429pt x 168.67387pt.
- [65 <./figuras/editor-geojson.png>] [66 <./figuras/implantacao-vercel.png> <./figuras/implantacao-railway.png> <./figuras/implantacao-docker.png>] [67] [68]
-Overfull \hbox (14.64105pt too wide) in paragraph at lines 355--356
+ [68 <./figuras/editor-geojson.png>] [69 <./figuras/implantacao-vercel.png> <./figuras/implantacao-railway.png> <./figuras/implantacao-docker.png>] [70] [71]
+Overfull \hbox (14.64105pt too wide) in paragraph at lines 356--357
  []$[]$ 
  []
 
-[69]
-<figuras/avaliacao-conclusao-dificuldades.png, id=2352, 751.608pt x 267.1581pt>
+[72]
+<figuras/avaliacao-conclusao-dificuldades.png, id=3533, 751.608pt x 267.1581pt>
 File: figuras/avaliacao-conclusao-dificuldades.png Graphic file (type png)
 <use figuras/avaliacao-conclusao-dificuldades.png>
-Package pdftex.def Info: figuras/avaliacao-conclusao-dificuldades.png  used on input line 367.
+Package pdftex.def Info: figuras/avaliacao-conclusao-dificuldades.png  used on input line 368.
 (pdftex.def)             Requested size: 446.13727pt x 158.57988pt.
- [70 <./figuras/avaliacao-conclusao-dificuldades.png>]) (2-textuais/5-conclusao.tex [71]
+ [73 <./figuras/avaliacao-conclusao-dificuldades.png>]) (2-textuais/5-conclusao.tex [74]
 Cap\'{\i }tulo 5.
-[72
+[75
 
-]) (documento.bbl [73]
+]) (documento.bbl [76]
 bibitemlist
-[74
-
-] [75]) [76] (3-pos-textuais/apendices/apendice-a.tex
-\bfseries AP\^ENDICE A.
 [77
 
-] [78]) [79]
+] [78]) [79] (3-pos-textuais/apendices/apendice-a.tex
+\bfseries AP\^ENDICE A.
+[80
+
+] [81]) [82]
 \tf@lof=\write8
 \openout8 = `documento.lof'.
 
@@ -1557,17 +1595,17 @@ L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 36094 strings out of 467867
- 644441 string characters out of 5428402
- 1315012 words of memory out of 5000000
- 63696 multiletter control sequences out of 15000+600000
- 716278 words of font info for 432 fonts, out of 8000000 for 9000
+ 38101 strings out of 467867
+ 680350 string characters out of 5428402
+ 1707456 words of memory out of 5000000
+ 65653 multiletter control sequences out of 15000+600000
+ 716147 words of font info for 427 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,13n,120p,2618b,1243s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\walis\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1000.pk> <C:\Users\walis\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1095.pk> <C:\Users\walis\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmbi8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on documento.pdf (80 pages, 9590170 bytes).
+ 99i,13n,120p,2647b,3248s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\walis\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tctt1000.pk> <C:\Users\walis\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1095.pk> <C:\Users\walis\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1000.pk> <C:\Users\walis\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmbi8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on documento.pdf (83 pages, 10537797 bytes).
 PDF statistics:
- 2910 PDF objects out of 2984 (max. 8388607)
- 277 named destinations out of 1000 (max. 500000)
- 94483 words of extra memory for PDF output out of 106986 (max. 10000000)
+ 4132 PDF objects out of 4296 (max. 8388607)
+ 329 named destinations out of 1000 (max. 500000)
+ 94999 words of extra memory for PDF output out of 106986 (max. 10000000)
 
