@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.1)  18 DEC 2026 05:28
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.1)  19 DEC 2026 00:21
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1376,7 +1376,7 @@ LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 39
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 ) [16]) (2-textuais/2-fundamentacao-teorica.tex [17]
 Cap\'{\i }tulo 2.
-<figuras/sobreposicao-camadas.png, id=393, 335.00156pt x 319.94531pt>
+<figuras/sobreposicao-camadas.png, id=390, 335.00156pt x 319.94531pt>
 File: figuras/sobreposicao-camadas.png Graphic file (type png)
 <use figuras/sobreposicao-camadas.png>
 Package pdftex.def Info: figuras/sobreposicao-camadas.png  used on input line 14.
@@ -1386,13 +1386,13 @@ Package pdftex.def Info: figuras/sobreposicao-camadas.png  used on input line 14
  <./figuras/sobreposicao-camadas.png>]
 
 pdfTeX warning: pdflatex (file ./figuras/dados-vetoriais-matriciais.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/dados-vetoriais-matriciais.pdf, id=404, 1625.07124pt x 974.64125pt>
+<figuras/dados-vetoriais-matriciais.pdf, id=401, 1625.07124pt x 974.64125pt>
 File: figuras/dados-vetoriais-matriciais.pdf Graphic file (type pdf)
 <use figuras/dados-vetoriais-matriciais.pdf>
 Package pdftex.def Info: figuras/dados-vetoriais-matriciais.pdf  used on input line 31.
 (pdftex.def)             Requested size: 309.56265pt x 185.65965pt.
 [19 <./figuras/dados-vetoriais-matriciais.pdf>]
-<figuras/coordenadas-geograficas.png, id=423, 709.65125pt x 435.6275pt>
+<figuras/coordenadas-geograficas.png, id=420, 709.65125pt x 435.6275pt>
 File: figuras/coordenadas-geograficas.png Graphic file (type png)
 <use figuras/coordenadas-geograficas.png>
 Package pdftex.def Info: figuras/coordenadas-geograficas.png  used on input line 53.
@@ -1416,7 +1416,7 @@ Overfull \hbox (6.53004pt too wide) in paragraph at lines 142--142
 [23]
 
 pdfTeX warning: pdflatex (file ./figuras/arquitetura-desacoplada.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/arquitetura-desacoplada.pdf, id=496, 1124.2pt x 652.4375pt>
+<figuras/arquitetura-desacoplada.pdf, id=493, 1124.2pt x 652.4375pt>
 File: figuras/arquitetura-desacoplada.pdf Graphic file (type pdf)
 <use figuras/arquitetura-desacoplada.pdf>
 Package pdftex.def Info: figuras/arquitetura-desacoplada.pdf  used on input line 224.
@@ -1431,7 +1431,7 @@ Cap\'{\i }tulo 3.
 
 
 pdfTeX warning: pdflatex (file ./figuras/etapas-metodologicas.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/etapas-metodologicas.pdf, id=830, 1164.35pt x 339.2675pt>
+<figuras/etapas-metodologicas.pdf, id=827, 1164.35pt x 339.2675pt>
 File: figuras/etapas-metodologicas.pdf Graphic file (type pdf)
 <use figuras/etapas-metodologicas.pdf>
 Package pdftex.def Info: figuras/etapas-metodologicas.pdf  used on input line 16.
@@ -1441,7 +1441,7 @@ Package pdftex.def Info: figuras/etapas-metodologicas.pdf  used on input line 16
  <./figuras/etapas-metodologicas.pdf>]
 
 pdfTeX warning: pdflatex (file ./figuras/arquitetura-geral.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/arquitetura-geral.pdf, id=1158, 1035.87pt x 732.7375pt>
+<figuras/arquitetura-geral.pdf, id=1155, 1035.87pt x 732.7375pt>
 File: figuras/arquitetura-geral.pdf Graphic file (type pdf)
 <use figuras/arquitetura-geral.pdf>
 Package pdftex.def Info: figuras/arquitetura-geral.pdf  used on input line 33.
@@ -1454,7 +1454,7 @@ LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <8> not available
  [35] [36]
 
 pdfTeX warning: pdflatex (file ./figuras/uml-componentes.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/uml-componentes.pdf, id=2165, 1003.75pt x 399.4925pt>
+<figuras/uml-componentes.pdf, id=2163, 1003.75pt x 399.4925pt>
 File: figuras/uml-componentes.pdf Graphic file (type pdf)
 <use figuras/uml-componentes.pdf>
 Package pdftex.def Info: figuras/uml-componentes.pdf  used on input line 218.
@@ -1462,7 +1462,7 @@ Package pdftex.def Info: figuras/uml-componentes.pdf  used on input line 218.
 [37 <./figuras/uml-componentes.pdf>]
 
 pdfTeX warning: pdflatex (file ./figuras/uml-sequencia.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/uml-sequencia.pdf, id=2493, 1084.05pt x 662.475pt>
+<figuras/uml-sequencia.pdf, id=2491, 1084.05pt x 662.475pt>
 File: figuras/uml-sequencia.pdf Graphic file (type pdf)
 <use figuras/uml-sequencia.pdf>
 Package pdftex.def Info: figuras/uml-sequencia.pdf  used on input line 235.
@@ -1470,7 +1470,7 @@ Package pdftex.def Info: figuras/uml-sequencia.pdf  used on input line 235.
 [38 <./figuras/uml-sequencia.pdf>]
 
 pdfTeX warning: pdflatex (file ./figuras/modelo-entidade-relacionamento.pdf): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
-<figuras/modelo-entidade-relacionamento.pdf, id=3037, 1062.97125pt x 834.11626pt>
+<figuras/modelo-entidade-relacionamento.pdf, id=3035, 1062.97125pt x 834.11626pt>
 File: figuras/modelo-entidade-relacionamento.pdf Graphic file (type pdf)
 <use figuras/modelo-entidade-relacionamento.pdf>
 Package pdftex.def Info: figuras/modelo-entidade-relacionamento.pdf  used on input line 262.
@@ -1491,7 +1491,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
  [44] [45] [46] [47] [48] [49] [50] [51] [52] [53] [54] [55] [56] [57] [58] [59]) (2-textuais/4-resultados.tex [60]
 Cap\'{\i }tulo 4.
-<figuras/interface-principal.png, id=3445, 1436.36626pt x 685.8122pt>
+<figuras/interface-principal.png, id=3443, 1436.36626pt x 685.8122pt>
 File: figuras/interface-principal.png Graphic file (type png)
 <use figuras/interface-principal.png>
 Package pdftex.def Info: figuras/interface-principal.png  used on input line 14.
@@ -1499,58 +1499,58 @@ Package pdftex.def Info: figuras/interface-principal.png  used on input line 14.
 [61
 
  <./figuras/interface-principal.png>]
-<figuras/responsividade-mobile.png, id=3453, 1296.845pt x 874.26625pt>
+<figuras/responsividade-mobile.png, id=3451, 1296.845pt x 874.26625pt>
 File: figuras/responsividade-mobile.png Graphic file (type png)
 <use figuras/responsividade-mobile.png>
 Package pdftex.def Info: figuras/responsividade-mobile.png  used on input line 26.
 (pdftex.def)             Requested size: 446.13727pt x 300.7684pt.
  [62 <./figuras/responsividade-mobile.png>]
-<figuras/organizacao-camadas.png, id=3460, 1439.3775pt x 686.565pt>
+<figuras/organizacao-camadas.png, id=3458, 1439.3775pt x 686.565pt>
 File: figuras/organizacao-camadas.png Graphic file (type png)
 <use figuras/organizacao-camadas.png>
 Package pdftex.def Info: figuras/organizacao-camadas.png  used on input line 44.
 (pdftex.def)             Requested size: 446.13727pt x 212.80151pt.
  [63 <./figuras/organizacao-camadas.png>]
-<figuras/visualizacao-geoespacial.png, id=3467, 1436.36626pt x 685.05937pt>
+<figuras/visualizacao-geoespacial.png, id=3465, 1436.36626pt x 685.05937pt>
 File: figuras/visualizacao-geoespacial.png Graphic file (type png)
 <use figuras/visualizacao-geoespacial.png>
 Package pdftex.def Info: figuras/visualizacao-geoespacial.png  used on input line 62.
 (pdftex.def)             Requested size: 446.13727pt x 212.77388pt.
  [64 <./figuras/visualizacao-geoespacial.png>]
-<figuras/medicao-impressao.png, id=3474, 1431.84938pt x 686.565pt>
+<figuras/medicao-impressao.png, id=3472, 1431.84938pt x 686.565pt>
 File: figuras/medicao-impressao.png Graphic file (type png)
 <use figuras/medicao-impressao.png>
 Package pdftex.def Info: figuras/medicao-impressao.png  used on input line 80.
 (pdftex.def)             Requested size: 446.13727pt x 213.91199pt.
  [65 <./figuras/medicao-impressao.png>]
-<figuras/gerenciamento-camadas.png, id=3481, 1443.14156pt x 685.8122pt>
+<figuras/gerenciamento-camadas.png, id=3479, 1443.14156pt x 685.8122pt>
 File: figuras/gerenciamento-camadas.png Graphic file (type png)
 <use figuras/gerenciamento-camadas.png>
 Package pdftex.def Info: figuras/gerenciamento-camadas.png  used on input line 98.
 (pdftex.def)             Requested size: 446.13727pt x 212.01357pt.
  [66 <./figuras/gerenciamento-camadas.png>]
-<figuras/cadastro-geojson.png, id=3489, 1434.86063pt x 684.30656pt>
+<figuras/cadastro-geojson.png, id=3487, 1434.86063pt x 684.30656pt>
 File: figuras/cadastro-geojson.png Graphic file (type png)
 <use figuras/cadastro-geojson.png>
 Package pdftex.def Info: figuras/cadastro-geojson.png  used on input line 108.
 (pdftex.def)             Requested size: 446.13727pt x 212.76978pt.
-<figuras/editor-geojson.png, id=3491, 1436.36626pt x 686.565pt>
+<figuras/editor-geojson.png, id=3489, 1436.36626pt x 686.565pt>
 File: figuras/editor-geojson.png Graphic file (type png)
 <use figuras/editor-geojson.png>
 Package pdftex.def Info: figuras/editor-geojson.png  used on input line 120.
 (pdftex.def)             Requested size: 446.13727pt x 213.24152pt.
  [67 <./figuras/cadastro-geojson.png>]
-<figuras/implantacao-vercel.png, id=3500, 1438.6247pt x 690.32906pt>
+<figuras/implantacao-vercel.png, id=3498, 1438.6247pt x 690.32906pt>
 File: figuras/implantacao-vercel.png Graphic file (type png)
 <use figuras/implantacao-vercel.png>
 Package pdftex.def Info: figuras/implantacao-vercel.png  used on input line 137.
 (pdftex.def)             Requested size: 351.51125pt x 168.67389pt.
-<figuras/implantacao-railway.png, id=3501, 1440.13031pt x 687.31781pt>
+<figuras/implantacao-railway.png, id=3499, 1440.13031pt x 687.31781pt>
 File: figuras/implantacao-railway.png Graphic file (type png)
 <use figuras/implantacao-railway.png>
 Package pdftex.def Info: figuras/implantacao-railway.png  used on input line 141.
 (pdftex.def)             Requested size: 353.41734pt x 168.67226pt.
-<figuras/implantacao-docker.png, id=3502, 1444.64719pt x 688.82344pt>
+<figuras/implantacao-docker.png, id=3500, 1444.64719pt x 688.82344pt>
 File: figuras/implantacao-docker.png Graphic file (type png)
 <use figuras/implantacao-docker.png>
 Package pdftex.def Info: figuras/implantacao-docker.png  used on input line 145.
@@ -1561,7 +1561,7 @@ Overfull \hbox (14.64105pt too wide) in paragraph at lines 356--357
  []
 
 [72]
-<figuras/avaliacao-conclusao-dificuldades.png, id=3533, 751.608pt x 267.1581pt>
+<figuras/avaliacao-conclusao-dificuldades.png, id=3531, 751.608pt x 267.1581pt>
 File: figuras/avaliacao-conclusao-dificuldades.png Graphic file (type png)
 <use figuras/avaliacao-conclusao-dificuldades.png>
 Package pdftex.def Info: figuras/avaliacao-conclusao-dificuldades.png  used on input line 368.
@@ -1597,15 +1597,15 @@ L3 programming layer <2020/03/25>
 Here is how much of TeX's memory you used:
  38101 strings out of 467867
  680350 string characters out of 5428402
- 1707456 words of memory out of 5000000
+ 1707427 words of memory out of 5000000
  65653 multiletter control sequences out of 15000+600000
  716147 words of font info for 427 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  99i,13n,120p,2647b,3248s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\walis\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tctt1000.pk> <C:\Users\walis\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1095.pk> <C:\Users\walis\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1000.pk> <C:\Users\walis\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmbi8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on documento.pdf (83 pages, 10537797 bytes).
+Output written on documento.pdf (83 pages, 10537360 bytes).
 PDF statistics:
- 4132 PDF objects out of 4296 (max. 8388607)
+ 4130 PDF objects out of 4296 (max. 8388607)
  329 named destinations out of 1000 (max. 500000)
  94999 words of extra memory for PDF output out of 106986 (max. 10000000)
 

@@ -1,27 +1,27 @@
 # Fdb version 4
-["bibtex documento"] 1797582509.33998 "documento.aux" "documento.bbl" "documento" 1797582514.89212 0
+["bibtex documento"] 1797582509.33998 "documento.aux" "documento.bbl" "documento" 1797650519.9268 0
   "./3-pos-textuais/referencias.bib" 1797572936 16983 79f5b7798f49940d96e36feb1dfc9cf5 ""
   "C:/Users/walis/AppData/Roaming/MiKTeX/bibtex/bib/abntex2/abntex2-options.bib" 1543103229 5396 4eb260dac60f150ae608d45252853090 ""
   "C:/Users/walis/AppData/Roaming/MiKTeX/bibtex/bst/abntex2/abntex2-alf.bst" 1543103230 60064 0819ac8568f9a482510a46e3a8a6f605 ""
-  "documento.aux" 1797582513 73088 ce1f0bfc6cb494d7d180c175edf45770 "pdflatex"
+  "documento.aux" 1797650518 73088 ce1f0bfc6cb494d7d180c175edf45770 "pdflatex"
   (generated)
   "documento.bbl"
   "documento.blg"
   (rewritten before read)
-["makeindex documento.idx"] 1797579991.6405 "documento.idx" "documento.ind" "documento" 1797582514.89175 0
-  "documento.idx" 1797582510 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+["makeindex documento.idx"] 1797579991.6405 "documento.idx" "documento.ind" "documento" 1797650519.92624 0
+  "documento.idx" 1797650515 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
   (generated)
   "documento.ilg"
   "documento.ind"
   (rewritten before read)
-["pdflatex"] 1797582509.6016 "c:/Users/walis/OneDrive/Documentos/TCC_Walisson/documento.tex" "documento.pdf" "documento" 1797582514.89272 0
+["pdflatex"] 1797650514.57957 "c:/Users/walis/OneDrive/Documentos/TCC_Walisson/documento.tex" "documento.pdf" "documento" 1797650519.92778 0
   "1-pre-textuais/abstract.tex" 1797459968 2441 52c0eb56d1bb48c4d232a3afd3a809fd ""
   "1-pre-textuais/agradecimentos.tex" 1795403184 2426 8ca4c21dc6d4ebcbfced93b76e23d3e5 ""
-  "1-pre-textuais/dedicatoria.tex" 1795399437 214 a785d9e518f843e2c73919d8eb5e7fa0 ""
+  "1-pre-textuais/dedicatoria.tex" 1797649548 212 d1d400e0141881a9dfa968b74211f695 ""
   "1-pre-textuais/epigrafe.tex" 1795403416 93 4f8dc9d9dc888edc0b39f321d1f81a93 ""
   "1-pre-textuais/lista-de-abreviaturas-e-siglas.tex" 1797573944 2284 f49edf1584709b36274a4dca2ebd4162 ""
   "1-pre-textuais/resumo.tex" 1797459935 2655 be25ed71d33adfabfe3357097343f273 ""
-  "2-textuais/1-introducao.tex" 1797582368 10441 f04f8b12d1be71f5431c96b87e36cbaa ""
+  "2-textuais/1-introducao.tex" 1797650176 10429 d84b9f42b784f256a02031b5e50029e5 ""
   "2-textuais/2-fundamentacao-teorica.tex" 1797579282 33984 69dfe560b48c467070472ce8d3807415 ""
   "2-textuais/3-metodologia.tex" 1797581772 78807 8b08a45c3fe85fe38562be92e5cdd939 ""
   "2-textuais/4-resultados.tex" 1797582507 30522 6dc95caad911b5eda826c4291fe6614a ""
@@ -237,16 +237,16 @@
   "C:/Users/walis/AppData/Roaming/MiKTeX/tex/latex/xpatch/xpatch.sty" 1585221260 8510 7803f78066c4f9d008405191a4b43073 ""
   "c:/Users/walis/OneDrive/Documentos/TCC_Walisson/documento.tex" 1797580435 10741 26787a17687bc3b3db1f90d0516e7150 ""
   "documento.acr" 1797574622 5064 a898cb8f9759ea2595f09e7ff1e68efc ""
-  "documento.aux" 1797582513 73088 ce1f0bfc6cb494d7d180c175edf45770 "pdflatex"
+  "documento.aux" 1797650518 73088 ce1f0bfc6cb494d7d180c175edf45770 "pdflatex"
   "documento.bbl" 1797582509 11439 ba004120370df96b07e91c1bd4a02bb5 "bibtex documento"
   "documento.glsdefs" 1786592293 398 74c743572a537185e509ee29475d98f7 ""
   "documento.ind" 1797579991 0 d41d8cd98f00b204e9800998ecf8427e "makeindex documento.idx"
-  "documento.lof" 1797582513 2834 4f12a744891d44c5ca99bed590b1174f "pdflatex"
-  "documento.lot" 1797582513 1632 bea9968450648f8bb5f139a67a806e2d "pdflatex"
+  "documento.lof" 1797650518 2834 4f12a744891d44c5ca99bed590b1174f "pdflatex"
+  "documento.lot" 1797650518 1632 bea9968450648f8bb5f139a67a806e2d "pdflatex"
   "documento.tex" 1797580435 10741 26787a17687bc3b3db1f90d0516e7150 ""
-  "documento.toc" 1797582513 9326 a61786fbe8fa1fe9b703b6095efe8834 "pdflatex"
+  "documento.toc" 1797650518 9326 a61786fbe8fa1fe9b703b6095efe8834 "pdflatex"
   "figuras/arquitetura-desacoplada.pdf" 1797515718 132171 6be213d97f9e76ea7cad5105588044f3 ""
-  "figuras/arquitetura-geral.pdf" 1794800116 1023909 ecd7fde0878983d47ef72cba75047da6 ""
+  "figuras/arquitetura-geral.pdf" 1797650495 1023992 bd390836be548f8bfd0493d974c2c2f8 ""
   "figuras/avaliacao-conclusao-dificuldades.png" 1795377421 241047 af483e6db8c2df111fbb66ce3458d717 ""
   "figuras/cadastro-geojson.png" 1793980230 524598 a16962fa59a7af815da17661c165c0c2 ""
   "figuras/coordenadas-geograficas.png" 1792204144 530858 3c2fcfeb97ff396ff69bebdd3c97f310 ""
